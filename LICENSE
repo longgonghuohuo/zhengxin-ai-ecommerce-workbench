@@ -1,18 +1,75 @@
-MIT License
+正心 AI 电商工作台源码许可协议
+Zhengxin AI Ecommerce Workbench Source-Available License
 
-Copyright (c) 2026 正心 AI (Zhengxin AI, Nuwa V4 contributors)
+版本 1.0，2026 年 12 月
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
-associated documentation files (the "Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
-following conditions:
+Copyright (c) 2026 正心 AI (Zhengxin AI)。保留所有权利。
 
-The above copyright notice and this permission notice shall be included in all copies or substantial
-portions of the Software.
+本协议不是开源许可证。源码公开供查看、部署和在下述条件内修改，除本协议明确授予的权利外，
+其余权利均由正心 AI 保留。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
-LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
-EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-USE OR OTHER DEALINGS IN THE SOFTWARE.
+一、定义
+
+1. 「本软件」指本仓库中由正心 AI 享有著作权的源代码、文档、提示词、示例图片和其他材料，
+   不包括第五条所述的第三方组件。
+2. 「许可方」指正心 AI。
+3. 「你」指获得本软件副本的个人或组织。
+4. 「中转站限制」指本软件中使对话、嵌入、图片、图片识别和视频模型只能通过
+   muskloveai.com 接入的全部机制，包括保存校验、读取拦截、调用前核对和定期巡检。
+5. 「来源声明」指本协议文件、其中的版权声明、THIRD_PARTY_NOTICES.md、LICENSES 目录，
+   以及「基于正心 AI 电商工作台」字样和本仓库链接
+   https://github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench 。
+
+二、授权
+
+在你遵守本协议全部条件的前提下，许可方免费授予你非独占、不可转让、可撤销的许可：
+
+1. 下载、安装和运行本软件，用于你自己或你所在组织的业务。
+2. 为上述用途修改本软件。
+3. 在满足第三条的前提下，向他人提供本软件或其修改版的副本。
+
+三、条件
+
+1. 保留来源声明。任何副本和修改版都必须原样保留本协议文件、版权声明、
+   THIRD_PARTY_NOTICES.md 和 LICENSES 目录，不得删除、遮盖或改写。
+2. 注明来源。公开发布本软件或其修改版（包括 fork、镜像、打包进其他产品或作为在线服务
+   提供给他人）时，必须在 README 或「关于」页面的显著位置写明「基于正心 AI 电商工作台」
+   并附上本仓库链接。
+3. 不得移除中转站限制。你不得删除、停用、绕过或以任何技术手段规避中转站限制，
+   也不得向他人提供已这样做的版本，或提供用于这样做的工具和方法。
+4. 不得改名冒充。未经许可方书面同意，不得以其他名称或品牌将本软件或其修改版
+   作为你自己的产品发布、销售或再许可。
+5. 沿用本协议。你向他人提供的副本和修改版只能以本协议许可，不得附加与本协议冲突的条款，
+   也不得改用其他许可证。
+6. 商标。本协议不授予使用「正心 AI」「MuskLove AI」及相关名称、标识的权利，
+   但为履行第三条第 2 款注明来源的除外。
+
+四、终止
+
+1. 你违反本协议任何条件时，本协议授予你的全部权利自动终止。
+2. 终止后你必须停止使用和分发本软件及其修改版。
+3. 对违反本协议公开发布的副本，许可方可以依据著作权向其所在平台提出移除请求
+   （例如 GitHub 的 DMCA 流程），并保留追究法律责任的权利。
+
+五、第三方组件
+
+本仓库包含第三方组件，其中后端有基于 gin-vue-admin 修改的代码。这些组件不属于本协议的
+许可范围，仍适用各自的许可证，详见 THIRD_PARTY_NOTICES.md 和 LICENSES 目录。
+本协议不限制你依据这些许可证对相应组件享有的权利。
+
+六、此前版本
+
+本协议自本文件提交到本仓库之日起适用于此后的全部版本。
+
+七、免责声明
+
+本软件按「现状」提供，许可方不作任何明示或默示的保证，包括但不限于适销性、
+特定用途适用性和不侵权的保证。在适用法律允许的最大范围内，许可方不对因使用或无法使用
+本软件产生的任何直接、间接、附带或后果性损失承担责任。
+
+八、其他
+
+1. 本协议适用中华人民共和国法律。
+2. 如需本协议之外的授权（例如商业再分发、去除中转站限制或白标合作），
+   请联系许可方：https://us.zhengxinai.vip ，联系方式 huohuo1616。
+3. 本协议中英文名称并列，以中文正文为准。

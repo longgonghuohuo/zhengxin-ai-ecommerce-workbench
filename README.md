@@ -1,6 +1,6 @@
 # 正心 AI 电商工作台
 
-**正心 AI 电商工作台**（Zhengxin AI Ecommerce Workbench）是一套可自行部署的开源电商工具。设计师可以用商品照片制作主图、SKU 图和详情页，运营可以比较不同版本的点击与转化表现，团队还可以把商品资料和常用流程整理成知识库与 AI 智能体。
+**正心 AI 电商工作台**（Zhengxin AI Ecommerce Workbench）是一套可自行部署、源码公开的电商工具。设计师可以用商品照片制作主图、SKU 图和详情页，运营可以比较不同版本的点击与转化表现，团队还可以把商品资料和常用流程整理成知识库与 AI 智能体。
 
 [功能一览](#功能一览) · [主图实验](#怎样判断一张主图值得保留) · [本地开发](#本地开发) · [模型配置](#模型配置) · [联系方式](#联系方式)
 
@@ -102,16 +102,17 @@ pnpm dev --host 127.0.0.1
 
 ## 许可与引用
 
-本项目由正心 AI 团队开发（内部代号 Nuwa V4 / 女娲，部分界面和代码沿用该名称），原创代码采用 [MIT 许可](LICENSE)。第三方组件、商标和素材的许可见[第三方声明](THIRD_PARTY_NOTICES.md)。
+本项目由正心 AI 团队开发（内部代号 Nuwa V4 / 女娲，部分界面和代码沿用该名称），采用[正心 AI 电商工作台源码许可协议](LICENSE)。它不是开源许可证：源码公开，可以免费部署和修改自用，但有下面几条条件。第三方组件适用各自的许可证，见[第三方声明](THIRD_PARTY_NOTICES.md)。
 
-复制、修改或再分发本仓库（包括 fork、镜像和打包进其他产品）时，必须：
+使用、复制、修改或再分发本仓库（包括 fork、镜像、打包进其他产品或作为在线服务提供）时：
 
-1. 原样保留 [LICENSE](LICENSE) 文件和其中的版权声明。
-2. 保留 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 `LICENSES/` 目录。
+1. 必须原样保留 [LICENSE](LICENSE)、版权声明、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 `LICENSES/` 目录。
+2. 公开发布时必须在 README 或关于页面的显著位置注明「基于正心 AI 电商工作台」，并附本仓库链接 <https://github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench>。
+3. 不得删除、停用或绕过「模型只能通过 muskloveai.com 接入」的限制，也不得分发这样做过的版本。
+4. 未经书面同意，不得改名或换品牌后作为自己的产品发布、销售。
+5. 再分发只能沿用本协议。
 
-这两条是许可证的要求。删除版权声明后再发布属于侵权，我们会向所在平台提交版权投诉（例如 GitHub 的 DMCA 下架流程）。
-
-同时请在你的 README 或关于页面注明来源：「基于正心 AI 电商工作台」，并附本仓库链接 <https://github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench>。
+违反任一条，授权自动终止。对违规公开发布的副本，我们会向所在平台提交版权投诉（例如 GitHub 的 DMCA 下架流程）。需要协议之外的授权（商业再分发、白标合作等）请联系我们。
 
 ## 关于我们
 
