@@ -1,0 +1,5 @@
+export * from './customer-detail-page'
+export * from './customer-list-page'
+export * from './data-health-page'
+export * from './customer-operations-page'
+export * from './customer-manager-page'

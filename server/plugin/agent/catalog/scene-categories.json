@@ -1,0 +1,1103 @@
+{
+  "categories": [
+    {
+      "key": "market-insight",
+      "name": "选品与市场洞察",
+      "description": "趋势选品、竞品分析、用户需求与市场机会",
+      "icon": "🔎",
+      "tone": "blue",
+      "sortOrder": 10
+    },
+    {
+      "key": "product-innovation",
+      "name": "产品开发与创新",
+      "description": "产品创意、设计草图、产品评分与开品决策",
+      "icon": "💡",
+      "tone": "amber",
+      "sortOrder": 20
+    },
+    {
+      "key": "image-design",
+      "name": "图片与视觉设计",
+      "description": "主图、详情页、品牌素材与批量作图",
+      "icon": "🎨",
+      "tone": "cyan",
+      "sortOrder": 30
+    },
+    {
+      "key": "video-content",
+      "name": "短视频与直播",
+      "description": "视频脚本、视频生成、直播与内容复盘",
+      "icon": "🎬",
+      "tone": "rose",
+      "sortOrder": 40
+    },
+    {
+      "key": "content-marketing",
+      "name": "内容与种草",
+      "description": "笔记、公众号、IP内容、选题与种草",
+      "icon": "✍️",
+      "tone": "rose",
+      "sortOrder": 50
+    },
+    {
+      "key": "marketing-ads",
+      "name": "营销与广告投放",
+      "description": "广告优化、大促营销、达人推广与投放复盘",
+      "icon": "🎯",
+      "tone": "amber",
+      "sortOrder": 60
+    },
+    {
+      "key": "store-operations",
+      "name": "店铺与商品运营",
+      "description": "店铺诊断、装修、商品管理与平台合规",
+      "icon": "🛒",
+      "tone": "blue",
+      "sortOrder": 70
+    },
+    {
+      "key": "sales-service",
+      "name": "销售与客户服务",
+      "description": "销售跟进、话术、客户服务与售后",
+      "icon": "🤝",
+      "tone": "green",
+      "sortOrder": 80
+    },
+    {
+      "key": "supply-logistics",
+      "name": "采购与物流",
+      "description": "采购、供应商、库存与物流履约",
+      "icon": "📦",
+      "tone": "cyan",
+      "sortOrder": 90
+    },
+    {
+      "key": "finance-analysis",
+      "name": "财务与经营分析",
+      "description": "利润、对账、定价、成本与经营决策",
+      "icon": "📊",
+      "tone": "slate",
+      "sortOrder": 100
+    },
+    {
+      "key": "people-organization",
+      "name": "人事与组织",
+      "description": "招聘、培训、绩效、薪酬与组织管理",
+      "icon": "👥",
+      "tone": "green",
+      "sortOrder": 110
+    },
+    {
+      "key": "office-delivery",
+      "name": "办公协作与 AI 陪跑",
+      "description": "会议、文档、知识整理与AI陪跑交付",
+      "icon": "🧭",
+      "tone": "amber",
+      "sortOrder": 120
+    }
+  ],
+  "legacy": {
+    "小红书": "",
+    "电商经营": "",
+    "作图设计": "image-design",
+    "视频内容": "video-content",
+    "管理经营": "",
+    "AI陪跑": "office-delivery",
+    "薪酬绩效": "people-organization",
+    "财税合规": "finance-analysis",
+    "人事与组织": "people-organization",
+    "产品创新": "product-innovation",
+    "运营策划": "",
+    "其他": ""
+  },
+  "assets": [
+    {
+      "name": "人生缩影智能体",
+      "type": "agent",
+      "module": "老板与经营",
+      "scene": "老板入门",
+      "category": "office-delivery"
+    },
+    {
+      "name": "企业AI战略智能体",
+      "type": "agent",
+      "module": "老板与经营",
+      "scene": "经营战略",
+      "category": "office-delivery"
+    },
+    {
+      "name": "目标拆解师",
+      "type": "agent",
+      "module": "老板与经营",
+      "scene": "经营战略",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "SWOT评分员",
+      "type": "agent",
+      "module": "老板与经营",
+      "scene": "经营战略",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "图案开发 Skill",
+      "type": "skill",
+      "module": "产品开发",
+      "scene": "图案开发",
+      "category": "product-innovation"
+    },
+    {
+      "name": "产品审美一致智能体",
+      "type": "agent",
+      "module": "产品开发",
+      "scene": "审美标准",
+      "category": "product-innovation"
+    },
+    {
+      "name": "产品设计稿草图 Skill",
+      "type": "skill",
+      "module": "产品开发",
+      "scene": "设计草图",
+      "category": "product-innovation"
+    },
+    {
+      "name": "产品爆款评分智能体",
+      "type": "agent",
+      "module": "产品开发",
+      "scene": "产品评分",
+      "category": "product-innovation"
+    },
+    {
+      "name": "爆款产品分析 Skill",
+      "type": "skill",
+      "module": "产品开发",
+      "scene": "爆品拆解",
+      "category": "product-innovation"
+    },
+    {
+      "name": "爆款元素分析 Skill",
+      "type": "skill",
+      "module": "产品开发",
+      "scene": "元素迁移",
+      "category": "product-innovation"
+    },
+    {
+      "name": "需求翻译官",
+      "type": "agent",
+      "module": "产品开发",
+      "scene": "开品准备",
+      "category": "product-innovation"
+    },
+    {
+      "name": "供应链算盘",
+      "type": "agent",
+      "module": "产品开发",
+      "scene": "供应链",
+      "category": "supply-logistics"
+    },
+    {
+      "name": "生死判官",
+      "type": "agent",
+      "module": "产品开发",
+      "scene": "开品决策",
+      "category": "product-innovation"
+    },
+    {
+      "name": "选品与商品力智能体",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "跨境选品",
+      "category": "market-insight"
+    },
+    {
+      "name": "抖音热销趋势选品 Skill",
+      "type": "skill",
+      "module": "选品与竞品",
+      "scene": "趋势选品",
+      "category": "market-insight"
+    },
+    {
+      "name": "淘宝热销款选品智能体",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "平台选品",
+      "category": "market-insight"
+    },
+    {
+      "name": "主图分析智能体",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "主图分析",
+      "category": "market-insight"
+    },
+    {
+      "name": "SKU分析智能体",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "SKU分析",
+      "category": "market-insight"
+    },
+    {
+      "name": "详情页分析智能体",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "详情页分析",
+      "category": "market-insight"
+    },
+    {
+      "name": "评价分析智能体",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "评价分析",
+      "category": "market-insight"
+    },
+    {
+      "name": "蓝海挖掘机",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "市场机会",
+      "category": "market-insight"
+    },
+    {
+      "name": "趋势预言家",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "趋势判断",
+      "category": "market-insight"
+    },
+    {
+      "name": "竞品解构师",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "竞品分析",
+      "category": "market-insight"
+    },
+    {
+      "name": "蚂蚁市场扫描仪",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "赛道筛选",
+      "category": "market-insight"
+    },
+    {
+      "name": "赛道增速计算器",
+      "type": "skill",
+      "module": "选品与竞品",
+      "scene": "增长评估",
+      "category": "market-insight"
+    },
+    {
+      "name": "深层心理破译员",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "用户定位",
+      "category": "market-insight"
+    },
+    {
+      "name": "Job-to-be-Done定义者",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "场景任务",
+      "category": "market-insight"
+    },
+    {
+      "name": "旅程侦探",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "痛点挖掘",
+      "category": "market-insight"
+    },
+    {
+      "name": "具体化翻译官",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "痛点挖掘",
+      "category": "market-insight"
+    },
+    {
+      "name": "痛点坐标轴筛选器",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "需求过滤",
+      "category": "market-insight"
+    },
+    {
+      "name": "竞品差评捕手",
+      "type": "skill",
+      "module": "选品与竞品",
+      "scene": "负面舆情",
+      "category": "market-insight"
+    },
+    {
+      "name": "预算时间掠夺者",
+      "type": "agent",
+      "module": "选品与竞品",
+      "scene": "替代品分析",
+      "category": "market-insight"
+    },
+    {
+      "name": "卖点策划智能体",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "卖点策划",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "评价撰写智能体",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "评价运营",
+      "category": "store-operations"
+    },
+    {
+      "name": "卖点拆分链接智能体",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "爆款裂变",
+      "category": "store-operations"
+    },
+    {
+      "name": "分拆链接输出5张图 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "爆款裂变",
+      "category": "image-design"
+    },
+    {
+      "name": "分拆链接输出详情页 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "爆款裂变",
+      "category": "image-design"
+    },
+    {
+      "name": "FABE转化师",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "价值表达",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "价格心理学家",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "定价策划",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "种草剧本家",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "种草策划",
+      "category": "content-marketing"
+    },
+    {
+      "name": "疑虑粉碎机",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "问大家",
+      "category": "sales-service"
+    },
+    {
+      "name": "3秒吸睛导演",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "主图策划",
+      "category": "image-design"
+    },
+    {
+      "name": "AIDA架构师",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "详情页策划",
+      "category": "image-design"
+    },
+    {
+      "name": "差异化猎手",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "车图策划",
+      "category": "image-design"
+    },
+    {
+      "name": "SEO关键词工厂",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "标题策划",
+      "category": "store-operations"
+    },
+    {
+      "name": "亚马逊 Listing 文案智能体",
+      "type": "agent",
+      "module": "跨境电商",
+      "scene": "Listing文案",
+      "category": "store-operations"
+    },
+    {
+      "name": "跨境白底图 Skill",
+      "type": "skill",
+      "module": "跨境电商",
+      "scene": "批量作图",
+      "category": "image-design"
+    },
+    {
+      "name": "亚马逊跨境主图 Skill",
+      "type": "skill",
+      "module": "跨境电商",
+      "scene": "场景主图",
+      "category": "image-design"
+    },
+    {
+      "name": "天猫投放ROI复盘智能体",
+      "type": "agent",
+      "module": "财务与投放",
+      "scene": "投放复盘",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "天猫价值链利润审查智能体",
+      "type": "agent",
+      "module": "财务与投放",
+      "scene": "利润审查",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "猫超毛保率监控智能体",
+      "type": "agent",
+      "module": "财务与投放",
+      "scene": "毛保率监控",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "主图点击率分析智能体",
+      "type": "agent",
+      "module": "财务与投放",
+      "scene": "点击诊断",
+      "category": "image-design"
+    },
+    {
+      "name": "一键出多图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "批量出图",
+      "category": "image-design"
+    },
+    {
+      "name": "高点击主图裂变 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "主图裂变",
+      "category": "image-design"
+    },
+    {
+      "name": "5张主图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "上架图",
+      "category": "image-design"
+    },
+    {
+      "name": "淘宝产品主图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "淘宝主图",
+      "category": "image-design"
+    },
+    {
+      "name": "详情页图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "详情页",
+      "category": "image-design"
+    },
+    {
+      "name": "评价图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "评价素材",
+      "category": "image-design"
+    },
+    {
+      "name": "Facebook 素材图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "社媒素材",
+      "category": "image-design"
+    },
+    {
+      "name": "独立站视觉图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "独立站素材",
+      "category": "image-design"
+    },
+    {
+      "name": "小红书买家分享图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "买家分享",
+      "category": "image-design"
+    },
+    {
+      "name": "品牌质感图 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "品牌视觉",
+      "category": "image-design"
+    },
+    {
+      "name": "推广图裂变 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "商品卡",
+      "category": "image-design"
+    },
+    {
+      "name": "人物卡 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "素材卡",
+      "category": "image-design"
+    },
+    {
+      "name": "视频产品卡提取 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "素材卡",
+      "category": "image-design"
+    },
+    {
+      "name": "竞品视频拆解智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "脚本拆解",
+      "category": "video-content"
+    },
+    {
+      "name": "爆款视频脚本改写智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "脚本改写",
+      "category": "video-content"
+    },
+    {
+      "name": "KOC脚本生成智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "达人合作",
+      "category": "video-content"
+    },
+    {
+      "name": "达人筛选评分智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "达人合作",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "达人投后复盘智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "达人复盘",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "前3秒钩子 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "挂车视频",
+      "category": "video-content"
+    },
+    {
+      "name": "转化镜头 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "挂车视频",
+      "category": "video-content"
+    },
+    {
+      "name": "引流直播间视频 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "直播引流",
+      "category": "video-content"
+    },
+    {
+      "name": "小红书视频 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "小红书视频",
+      "category": "video-content"
+    },
+    {
+      "name": "故事板生视频 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "故事板",
+      "category": "video-content"
+    },
+    {
+      "name": "功效动画创意裂变 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "功效动画",
+      "category": "video-content"
+    },
+    {
+      "name": "自有爆款素材换场景 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "素材复刻",
+      "category": "video-content"
+    },
+    {
+      "name": "竞品素材换场景 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "素材复刻",
+      "category": "video-content"
+    },
+    {
+      "name": "AI短剧 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "AI短剧",
+      "category": "video-content"
+    },
+    {
+      "name": "短视频高消耗素材分析智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "素材复盘",
+      "category": "video-content"
+    },
+    {
+      "name": "直播复盘智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "直播复盘",
+      "category": "video-content"
+    },
+    {
+      "name": "直播间弹幕评论收集 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "弹幕洞察",
+      "category": "video-content"
+    },
+    {
+      "name": "品牌视频 Skill",
+      "type": "skill",
+      "module": "短视频与直播",
+      "scene": "品牌视频",
+      "category": "video-content"
+    },
+    {
+      "name": "视频答疑智能体",
+      "type": "agent",
+      "module": "短视频与直播",
+      "scene": "提示词答疑",
+      "category": "video-content"
+    },
+    {
+      "name": "B2B报价智能体",
+      "type": "agent",
+      "module": "销售与客服",
+      "scene": "B2B报价",
+      "category": "sales-service"
+    },
+    {
+      "name": "B2B销售顾问智能体",
+      "type": "agent",
+      "module": "销售与客服",
+      "scene": "B2B销售",
+      "category": "sales-service"
+    },
+    {
+      "name": "销售话术抓取 Skill",
+      "type": "skill",
+      "module": "销售与客服",
+      "scene": "话术采集",
+      "category": "sales-service"
+    },
+    {
+      "name": "销冠技术提取 Skill",
+      "type": "skill",
+      "module": "销售与客服",
+      "scene": "能力萃取",
+      "category": "sales-service"
+    },
+    {
+      "name": "客户阶段分析智能体",
+      "type": "agent",
+      "module": "销售与客服",
+      "scene": "客户判断",
+      "category": "sales-service"
+    },
+    {
+      "name": "销售陪练智能体",
+      "type": "agent",
+      "module": "销售与客服",
+      "scene": "销售训练",
+      "category": "sales-service"
+    },
+    {
+      "name": "退款复盘分析智能体",
+      "type": "agent",
+      "module": "销售与客服",
+      "scene": "退款复盘",
+      "category": "sales-service"
+    },
+    {
+      "name": "IP口吻提取 Skill",
+      "type": "skill",
+      "module": "IP与内容",
+      "scene": "IP复刻",
+      "category": "content-marketing"
+    },
+    {
+      "name": "IP选题盲区智能体",
+      "type": "agent",
+      "module": "IP与内容",
+      "scene": "选题诊断",
+      "category": "content-marketing"
+    },
+    {
+      "name": "爆款选题生成智能体",
+      "type": "agent",
+      "module": "IP与内容",
+      "scene": "选题生成",
+      "category": "content-marketing"
+    },
+    {
+      "name": "IP内容获客智能体",
+      "type": "agent",
+      "module": "IP与内容",
+      "scene": "内容获客",
+      "category": "content-marketing"
+    },
+    {
+      "name": "不露脸口播文案智能体",
+      "type": "agent",
+      "module": "IP与内容",
+      "scene": "口播内容",
+      "category": "content-marketing"
+    },
+    {
+      "name": "过往内容数据提取 Skill",
+      "type": "skill",
+      "module": "IP与内容",
+      "scene": "内容数据",
+      "category": "content-marketing"
+    },
+    {
+      "name": "过往内容数据分析 Skill",
+      "type": "skill",
+      "module": "IP与内容",
+      "scene": "内容数据",
+      "category": "content-marketing"
+    },
+    {
+      "name": "直播弹幕抓取 Skill",
+      "type": "skill",
+      "module": "IP与内容",
+      "scene": "直播洞察",
+      "category": "video-content"
+    },
+    {
+      "name": "GEO文章智能体",
+      "type": "agent",
+      "module": "IP与内容",
+      "scene": "GEO内容",
+      "category": "content-marketing"
+    },
+    {
+      "name": "招聘面试记录 Skill",
+      "type": "skill",
+      "module": "人事与组织",
+      "scene": "招聘记录",
+      "category": "people-organization"
+    },
+    {
+      "name": "岗位画像透视镜",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "招聘",
+      "category": "people-organization"
+    },
+    {
+      "name": "JD撰写智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "招聘",
+      "category": "people-organization"
+    },
+    {
+      "name": "简历筛选智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "招聘",
+      "category": "people-organization"
+    },
+    {
+      "name": "面试设计智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "招聘",
+      "category": "people-organization"
+    },
+    {
+      "name": "邀约话术智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "招聘",
+      "category": "people-organization"
+    },
+    {
+      "name": "课程萃取智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "培训",
+      "category": "people-organization"
+    },
+    {
+      "name": "培训内容生产智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "培训",
+      "category": "people-organization"
+    },
+    {
+      "name": "培训效果评估智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "培训",
+      "category": "people-organization"
+    },
+    {
+      "name": "智能陪练智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "培训",
+      "category": "people-organization"
+    },
+    {
+      "name": "薪酬对标智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "薪酬",
+      "category": "people-organization"
+    },
+    {
+      "name": "指标拆解智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "绩效",
+      "category": "people-organization"
+    },
+    {
+      "name": "绩效辅导智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "绩效",
+      "category": "people-organization"
+    },
+    {
+      "name": "制度咨询智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "员工关系",
+      "category": "people-organization"
+    },
+    {
+      "name": "冲突调解智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "员工关系",
+      "category": "people-organization"
+    },
+    {
+      "name": "离职洞察智能体",
+      "type": "agent",
+      "module": "人事与组织",
+      "scene": "员工关系",
+      "category": "people-organization"
+    },
+    {
+      "name": "小红书电商内容策划智能体",
+      "type": "agent",
+      "module": "运营增长",
+      "scene": "小红书内容策划",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书对标笔记筛选 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "对标筛选",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书爆文结构拆解 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "爆文拆解",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书爆款标题 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "标题策划",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书爆文正文 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "笔记正文",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书标签组合 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "标签策略",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书封面策划 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "小红书封面",
+      "category": "image-design"
+    },
+    {
+      "name": "小红书图文编排 Skill",
+      "type": "skill",
+      "module": "视觉设计",
+      "scene": "图文编排",
+      "category": "image-design"
+    },
+    {
+      "name": "小红书评论区运营 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "评论区运营",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书超级模板裂变 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "内容裂变",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书笔记复盘诊断 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "笔记复盘",
+      "category": "content-marketing"
+    },
+    {
+      "name": "小红书女装内容策略 Skill",
+      "type": "skill",
+      "module": "运营增长",
+      "scene": "女装内容策略",
+      "category": "content-marketing"
+    },
+    {
+      "name": "BOSS知识IP人才筛选Skill",
+      "type": "skill",
+      "module": "人事与组织",
+      "scene": "招聘筛选",
+      "category": "people-organization"
+    },
+    {
+      "name": "售后争议证据智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "sales-service"
+    },
+    {
+      "name": "跨境物流订舱智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "supply-logistics"
+    },
+    {
+      "name": "多平台订单对账智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "批量改价风控智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "finance-analysis"
+    },
+    {
+      "name": "跨平台采购优化智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "supply-logistics"
+    },
+    {
+      "name": "搜索广告出价优化智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "大促活动配置智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "marketing-ads"
+    },
+    {
+      "name": "独立站品牌装修智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "store-operations"
+    },
+    {
+      "name": "跨境店铺诊断智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "store-operations"
+    },
+    {
+      "name": "受限商品恢复智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "store-operations"
+    },
+    {
+      "name": "Listing 合规证据审查智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "store-operations"
+    },
+    {
+      "name": "商品变体治理智能体",
+      "type": "agent",
+      "module": "",
+      "scene": "",
+      "category": "store-operations"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+# ---- 依赖 ----
+node_modules/
+/server/node_modules
+
+# ---- 构建产物 ----
+/web/dist
+/web/dist.zip
+/web/tsconfig.tsbuildinfo
+/server/server
+/server/gva
+/server/__debug_bin*
+*.exe
+*.test
+*.out
+
+# ---- 本地配置与运行时数据（禁止提交，含凭证）----
+/server/config.yaml
+/server/config.*.yaml
+!/server/config.example.yaml
+/server/log/
+/server/latest_log
+/server/uploads/
+/server/certs/
+/server/dump.rdb
+/server/boot.log
+
+# ---- 本地环境变量 ----
+.env
+.env.local
+.env.*.local
+
+# ---- 日志 ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+web/.pnpm-debug.log
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.iml
+
+# ---- AI 工具的本地状态（技能与规则要提交，个人状态不提交）----
+.claude/settings.local.json
+.claude/projects/
+.claude/plans/
+.claude/scheduled_tasks.lock
+.claude/shell-snapshots/
+.codex/sessions/
+.codex/hooks.json
+.codex/hooks/
+
+# ---- scripts/dev.sh 的运行时状态 ----
+.dev-pids/
+.dev-logs/
+
+# ---- 临时 ----
+rm_file/
+tmp/
+/.worktrees/
+
+# ---- 包管理缓存 ----
+.pnpm-store/
+
+# Isolated operations-analysis local demo data
+.operations-demo/

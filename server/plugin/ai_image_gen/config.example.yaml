@@ -1,0 +1,31 @@
+# AI图片生成插件配置（示例）
+# 注意：本插件实际的模型与密钥来自 model_manager(mm_model + provider)，此文件仅为历史示例，
+# 不要在此填写真实密钥；请用占位符，真实密钥配置在 model_manager 后台。
+ai-image-gen:
+  # 火山引擎配置
+  huoshan:
+    api-url: https://ark.cn-beijing.volces.com/api/v3/images/generations
+    api-key: YOUR_VOLCENGINE_ARK_API_KEY
+    model: doubao-seedream-4-0-250828
+
+  # Nano Banana配置
+  nano-banana:
+    api-url: https://api.acedata.cloud/nano-banana/images
+    # Nano Banana 视频接口（如果有）
+    video-api-url: https://api.acedata.cloud/nano-banana/videos
+    tasks-api-url: https://api.acedata.cloud/nano-banana/tasks
+    token: YOUR_ACEDATA_TOKEN
+
+  # Sora 配置（OpenAI Sora 视频生成）
+  sora:
+    video-api-url: https://api.acedata.cloud/sora/videos
+    tasks-api-url: https://api.acedata.cloud/sora/tasks
+    token: YOUR_ACEDATA_TOKEN
+
+  # OpenAI-HK（谷歌 nano-banana 绘图模型）
+  openai-hk:
+    api-base: https://api.openai-hk.com
+    api-key: YOUR_OPENAI_HK_API_KEY
+    model: nano-banana
+    hd-model: nano-banana-hd
+    quality: low

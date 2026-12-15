@@ -1,0 +1,11 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect x="31" y="31" width="450" height="450" rx="101" fill="#F4EFE2" stroke="#3A362C" stroke-opacity="0.12" stroke-width="6"/>
+  <!-- 五色石拱：补天 -->
+  <circle cx="118" cy="330" r="44" fill="#8A5A83"/>
+  <circle cx="164" cy="216" r="46" fill="#C4593B"/>
+  <circle cx="256" cy="164" r="48" fill="#28503F"/>
+  <circle cx="348" cy="216" r="46" fill="#D9A441"/>
+  <circle cx="394" cy="330" r="44" fill="#7A9E7E"/>
+  <!-- 大地基线 -->
+  <path d="M 96 396 L 416 396" stroke="#28503F" stroke-width="34" stroke-linecap="round"/>
+</svg>

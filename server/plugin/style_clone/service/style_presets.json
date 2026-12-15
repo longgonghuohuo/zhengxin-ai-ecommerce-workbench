@@ -1,0 +1,652 @@
+[
+  {
+    "key": "ccd-night",
+    "version": "2026-09-06-v1",
+    "name": "CCD 夜间街拍",
+    "category": "街拍",
+    "tags": [
+      "直闪",
+      "夜景",
+      "抓拍感"
+    ],
+    "description": "明亮前景与暗色街巷拉开层次，用直闪、轻微颗粒和自然姿态，呈现随手街拍的松弛感。",
+    "referenceImageUrls": [
+      "/style-library/v1/ccd-01.png",
+      "/style-library/v1/ccd-02.png",
+      "/style-library/v1/ccd-03.png"
+    ],
+    "rules": [
+      {
+        "dimension": "光线",
+        "rule": "近轴直闪照亮主体，保留清晰阴影；远处街灯作为少量暖色环境光。"
+      },
+      {
+        "dimension": "背景",
+        "rule": "夜间真实街巷，有纵深且背景比主体更暗，不复制示例的具体街道或店铺。"
+      },
+      {
+        "dimension": "质感",
+        "rule": "轻微数字颗粒和克制的锐度，保持皮肤自然与服装结构清楚。"
+      },
+      {
+        "dimension": "镜头",
+        "rule": "平视或轻微俯视的自然全身/四分之三身构图，动作克制、避免遮住商品。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v1/ccd-01.png",
+        "observation": "近处人物被闪光照亮，墙上有清晰投影，远处路灯与暗巷形成纵深。"
+      },
+      {
+        "imageUrl": "/style-library/v1/ccd-02.png",
+        "observation": "全身人物位于灰墙前，面部与衣服可辨，画面右侧保留暖色夜间环境光。"
+      },
+      {
+        "imageUrl": "/style-library/v1/ccd-03.png",
+        "observation": "人物站在卷帘门前，前景亮、远街暗；略俯机位下仍能辨认衣服轮廓。"
+      }
+    ],
+    "suitableFor": [
+      "成人休闲服装",
+      "外套与连衣裙",
+      "社媒街拍"
+    ],
+    "avoid": [
+      "示例的脸、服装款式与配色不属于风格规则。",
+      "复杂印花、刺绣和深色面料需逐张检查，颗粒不能掩盖商品细节。"
+    ],
+    "provenance": "原创 AI 示例；经逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "daylight-commute",
+    "version": "2026-09-06-v1",
+    "name": "自然光通勤",
+    "category": "通勤",
+    "tags": [
+      "自然光",
+      "浅色建筑",
+      "日常穿搭"
+    ],
+    "description": "在浅色建筑与通透空间中，用自然侧光和柔和色调突出面料、廓形与日常通勤气质。",
+    "referenceImageUrls": [
+      "/style-library/v1/daylight-01.png",
+      "/style-library/v1/daylight-02.png",
+      "/style-library/v1/daylight-03.png"
+    ],
+    "rules": [
+      {
+        "dimension": "光线",
+        "rule": "自然侧光或柔和散射光，保留适度阴影，不用夜间直闪或戏剧性黑底。"
+      },
+      {
+        "dimension": "背景",
+        "rule": "浅色石材或混凝土建筑与步行空间，背景适度虚化，主体完整清楚。"
+      },
+      {
+        "dimension": "色调",
+        "rule": "环境以暖灰、中性色为主，控制背景饱和度；商品颜色以用户原图为准。"
+      },
+      {
+        "dimension": "镜头",
+        "rule": "平视为主，全身或四分之三身，留出空间与自然姿态，优先表现穿着廓形。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v1/daylight-01.png",
+        "observation": "浅色西装与石材建筑同框，自然散射光柔和；侧后方步道提供空间纵深。"
+      },
+      {
+        "imageUrl": "/style-library/v1/daylight-02.png",
+        "observation": "浅色走廊侧面入光，地面有阳光投影，衬衫与裤装轮廓清楚。"
+      },
+      {
+        "imageUrl": "/style-library/v1/daylight-03.png",
+        "observation": "混凝土庭院中的全身人物，侧光塑造针织纹理，背景与人物保持自然层次。"
+      }
+    ],
+    "suitableFor": [
+      "成人通勤装",
+      "衬衫、西装与针织",
+      "日常穿搭展示"
+    ],
+    "avoid": [
+      "不把示例的服装颜色或模特身份带入用户商品。",
+      "若商品需要突出强烈反光或夜间用途，应另选合适风格。"
+    ],
+    "provenance": "原创 AI 示例；经逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "ins-architecture",
+    "version": "2026-09-06-v1",
+    "name": "冷感建筑街拍",
+    "category": "ins",
+    "tags": [
+      "建筑留白",
+      "几何光影",
+      "冷感"
+    ],
+    "description": "几何建筑与大面积留白，用冷静的表情、克制的动作和强烈的空间比例建立编辑感。",
+    "referenceImageUrls": [
+      "/style-library/v2/ins-architecture-1.png",
+      "/style-library/v2/ins-architecture-2.png",
+      "/style-library/v2/ins-architecture-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "混凝土立面、梁柱和阶梯形成明确几何线条，环境以冷灰中性色为主。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "侧光形成大块几何明暗，或用散射光呈现混凝土纹理；主体不能黑成剪影。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "广景或低机位，人物偏置，保留较多负空间；商品细节版应拉近，避免主体过小。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "姿态克制、表情平静，不强制商品变成黑灰色。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/ins-architecture-1.png",
+        "observation": "悬挑混凝土梁占据大部分画面，人物靠下，斜向日光分割墙面。"
+      },
+      {
+        "imageUrl": "/style-library/v2/ins-architecture-2.png",
+        "observation": "浅色上衣人物位于两块混凝土墙之间，前景立面构成框景。"
+      },
+      {
+        "imageUrl": "/style-library/v2/ins-architecture-3.png",
+        "observation": "深灰大衣人物站在阶梯右侧，顶部斜光与墙面阴影形成几何层次。"
+      }
+    ],
+    "suitableFor": [
+      "成人西装与大衣",
+      "廓形服装",
+      "品牌氛围图"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "大留白适合氛围图，商品主图应另做近景；不可为冷感而改变商品配色。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "ins-french-film",
+    "version": "2026-09-06-v1",
+    "name": "法式胶片日常",
+    "category": "ins",
+    "tags": [
+      "胶片",
+      "旧街道",
+      "行走抓拍"
+    ],
+    "description": "旧石墙与缓慢街道里的随性片刻，轻胶片质感配合行走和侧身，让穿搭带有日记感。",
+    "referenceImageUrls": [
+      "/style-library/v2/ins-french-film-1.png",
+      "/style-library/v2/ins-french-film-2.png",
+      "/style-library/v2/ins-french-film-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "旧石材街道、橱窗或铁艺栏杆，环境使用克制暖灰，不复制具体商铺标识。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "柔和自然光，低至中对比度，保留衣料纹理和真实肤色。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "平视中全景、侧身或行走瞬间，保留街道纵深。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "轻微胶片颗粒和自然表情，避免过度磨皮；暖色仅限摄影氛围，不覆盖商品本色。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/ins-french-film-1.png",
+        "observation": "深蓝开衫人物走过书店橱窗和旧石墙，暖灰背景与自然步态呈现日记感。"
+      },
+      {
+        "imageUrl": "/style-library/v2/ins-french-film-2.png",
+        "observation": "人物侧身倚靠铁艺栏杆，远处旧建筑虚化，衣袖和裙装纹理可见。"
+      },
+      {
+        "imageUrl": "/style-library/v2/ins-french-film-3.png",
+        "observation": "棕色夹克人物在石板路上行走，旧墙与自行车构成生活场景。"
+      }
+    ],
+    "suitableFor": [
+      "针织与衬衫",
+      "日常休闲服装",
+      "秋季穿搭"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "不强制添加贝雷帽、围巾或法式服装；颗粒不能抹掉细小纹样。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "ins-coast",
+    "version": "2026-09-06-v1",
+    "name": "海岸度假日记",
+    "category": "ins",
+    "tags": [
+      "海岸",
+      "日光",
+      "风感"
+    ],
+    "description": "海岸、阳光和风里的自由状态，用通透海色、自然逆光与舒展动作呈现度假氛围。",
+    "referenceImageUrls": [
+      "/style-library/v2/ins-coast-1.png",
+      "/style-library/v2/ins-coast-2.png",
+      "/style-library/v2/ins-coast-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "海岸步道、白墙露台或沙滩，保留开阔海面与天空。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "明亮自然日光或傍晚逆光，保留高光细节，面部及商品获得自然补光。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "全身或四分之三身，行走、倚靠或轻伸展；风只影响合理的发丝和衣摆。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "环境蓝绿和暖沙色相衬，商品颜色与面料以用户事实图为准。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/ins-coast-1.png",
+        "observation": "白裙人物行走在海岸石径，蓝海和白色建筑可见，发丝被风吹动。"
+      },
+      {
+        "imageUrl": "/style-library/v2/ins-coast-2.png",
+        "observation": "浅蓝衬衫人物倚靠白墙露台，强日光在衣服上形成清楚明暗，背景为海湾。"
+      },
+      {
+        "imageUrl": "/style-library/v2/ins-coast-3.png",
+        "observation": "橙棕色套装人物站在沙滩举起双臂，傍晚逆光照亮发丝，海浪在后方。"
+      }
+    ],
+    "suitableFor": [
+      "成人度假服装",
+      "亚麻与轻薄服装",
+      "夏季穿搭"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "不能将普通面料自动改成亚麻或透明材质；风感不得改变衣长和版型。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "xhs-cafe",
+    "version": "2026-09-06-v1",
+    "name": "咖啡店松弛感",
+    "category": "小红书",
+    "tags": [
+      "窗光",
+      "木质空间",
+      "松弛感"
+    ],
+    "description": "窗边、木桌和一杯咖啡构成有温度的日常片刻，像朋友帮忙拍的一组穿搭照。",
+    "referenceImageUrls": [
+      "/style-library/v2/xhs-cafe-1.png",
+      "/style-library/v2/xhs-cafe-2.png",
+      "/style-library/v2/xhs-cafe-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "有真实使用痕迹的咖啡店、木质桌椅和少量陶瓷道具，避免道具堆满主体。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "自然窗边侧光，人物亮、室内背景略暗，保留柔和明暗过渡。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "中景至全身，可坐姿、门口站姿或倚靠柜台；脸部自然，动作轻松。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "针织或布料应可辨；杯子、桌沿和手臂不能遮挡待展示的关键商品部位。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/xhs-cafe-1.png",
+        "observation": "人物坐在窗边木桌旁，窗光照亮针织开衫，后方室内较暗。"
+      },
+      {
+        "imageUrl": "/style-library/v2/xhs-cafe-2.png",
+        "observation": "灰色卫衣人物站在木质门框处，手持纸杯，侧光呈现门槛与衣服层次。"
+      },
+      {
+        "imageUrl": "/style-library/v2/xhs-cafe-3.png",
+        "observation": "绿衬衫人物在咖啡机旁侧身站立，木柜、杯子和窗帘形成暖色生活背景。"
+      }
+    ],
+    "suitableFor": [
+      "针织与卫衣",
+      "日常衬衫",
+      "生活方式穿搭"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "坐姿可能遮挡裤装和裙长；以完整款式展示为目的时优先全身站姿。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "xhs-phone",
+    "version": "2026-09-06-v1",
+    "name": "原生手机随拍",
+    "category": "小红书",
+    "tags": [
+      "手机感",
+      "朋友视角",
+      "自然抓拍"
+    ],
+    "description": "保留手机随手拍的即时感：轻微倾斜、真实生活背景和自然笑容，减少刻意摆拍。",
+    "referenceImageUrls": [
+      "/style-library/v2/xhs-phone-1.png",
+      "/style-library/v2/xhs-phone-2.png",
+      "/style-library/v2/xhs-phone-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "便利店外、公园或住宅步道等普通生活背景，环境有细节，不虚构可读商标。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "普通自然光和手机自动曝光观感，保留肤质，不用棚拍光或重胶片滤镜。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "朋友距离的轻俯视或平视，轻微倾斜构图、自然回头或行走；不使用夸张广角拉伸商品。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "景深较深，细节自然；保持商品边缘清楚，禁止为随拍感添加遮挡商品的运动模糊。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/xhs-phone-1.png",
+        "observation": "深蓝卫衣人物在便利店门口笑着行走，镜头倾斜，日常货架和街道仍可辨。"
+      },
+      {
+        "imageUrl": "/style-library/v2/xhs-phone-2.png",
+        "observation": "白T人物坐在树下长椅上抬头微笑，树木和周围建筑保留较多细节。"
+      },
+      {
+        "imageUrl": "/style-library/v2/xhs-phone-3.png",
+        "observation": "粉色卫衣人物在有盆栽的住宅走廊回头，略倾斜画面保留生活感。"
+      }
+    ],
+    "suitableFor": [
+      "卫衣与T恤",
+      "休闲裤装",
+      "日常穿搭笔记"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "原生手机感是摄影方向，不代表真实消费者拍摄；不要添加水印、社交界面或虚构评价。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "xhs-korean",
+    "version": "2026-09-06-v1",
+    "name": "清透韩系日常",
+    "category": "小红书",
+    "tags": [
+      "清透",
+      "柔光",
+      "浅色空间"
+    ],
+    "description": "明亮浅色空间和柔和窗光，搭配干净构图与轻松表情，让日常穿搭清楚、通透。",
+    "referenceImageUrls": [
+      "/style-library/v2/xhs-korean-1.png",
+      "/style-library/v2/xhs-korean-2.png",
+      "/style-library/v2/xhs-korean-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "白墙、纱帘与少量浅木家具，环境整洁，避免背景过多装饰。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "充足柔和自然窗光，阴影浅但保留立体感，白色商品不可过曝丢细节。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "平视全身或坐姿中全景，构图平稳，背景留出呼吸空间。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "肤质自然、衣料清楚；浅色只描述环境，不改变商品本身色彩。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/xhs-korean-1.png",
+        "observation": "浅蓝衬衫人物站在纱帘和白墙边，均匀窗光照亮白色裤装。"
+      },
+      {
+        "imageUrl": "/style-library/v2/xhs-korean-2.png",
+        "observation": "灰色针织人物坐在浅木椅上，海军蓝百褶裙在明亮环境中保持层次。"
+      },
+      {
+        "imageUrl": "/style-library/v2/xhs-korean-3.png",
+        "observation": "针织背心人物站在白色拱门旁，窗光柔和，背景家具保持浅色简洁。"
+      }
+    ],
+    "suitableFor": [
+      "衬衫与针织",
+      "裙装与通勤装",
+      "干净日常穿搭"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "不默认改变模特族裔或面貌；高亮环境不能将深色商品洗成浅色。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "unique-y2k",
+    "version": "2026-09-06-v1",
+    "name": "千禧直闪 Y2K",
+    "category": "个性风格",
+    "tags": [
+      "Y2K",
+      "金属反光",
+      "近广角"
+    ],
+    "description": "金属空间、强直闪和近广角构图，制造千禧数码相机式的张力与俏皮感。",
+    "referenceImageUrls": [
+      "/style-library/v2/unique-y2k-1.png",
+      "/style-library/v2/unique-y2k-2.png",
+      "/style-library/v2/unique-y2k-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "金属电梯、镀铬门框或夜间停车场，以反光结构构成背景。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "近轴硬直闪，金属有清晰高光，主体明亮而背景偏暗。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "略低机位或倾斜的近广角，中全景为主；允许活泼姿态，但商品比例不能夸张变形。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "保留数码抓拍的锐利质感，反光作用于环境；不要给用户商品添加金属材质、露肤剪裁或亮色配件。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/unique-y2k-1.png",
+        "observation": "蓝色夹克人物在金属电梯中低机位出镜，银色墙面高光强烈，画面略倾斜。"
+      },
+      {
+        "imageUrl": "/style-library/v2/unique-y2k-2.png",
+        "observation": "黑色外套人物在停车场向镜头前倾，面部直闪明显，后方金属栏杆可见。"
+      },
+      {
+        "imageUrl": "/style-library/v2/unique-y2k-3.png",
+        "observation": "紫色外套人物站在金属门框间，手臂展开，倾斜构图与闪光增强张力。"
+      }
+    ],
+    "suitableFor": [
+      "成人街头服装",
+      "运动与机能服装",
+      "个性社媒封面"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "近广角与强闪光易影响商品比例和反光质感，出图后重点核对；不将衣服自动改成金属面料。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "unique-rain",
+    "version": "2026-09-06-v1",
+    "name": "电影雨夜",
+    "category": "个性风格",
+    "tags": [
+      "雨夜",
+      "冷暖光",
+      "电影感"
+    ],
+    "description": "雨后的城市灯光在路面倒映，人物停留在街角或橱窗前，形成克制的电影叙事感。",
+    "referenceImageUrls": [
+      "/style-library/v2/unique-rain-1.png",
+      "/style-library/v2/unique-rain-2.png",
+      "/style-library/v2/unique-rain-3.png"
+    ],
+    "rules": [
+      {
+        "dimension": "环境",
+        "rule": "雨夜街道、玻璃候车亭或橱窗，湿地反光与远处车灯提供多层纵深。"
+      },
+      {
+        "dimension": "光线",
+        "rule": "冷暖环境光主要落在背景和地面；为主体保留中性柔光，不把彩色灯光染进商品本色。"
+      },
+      {
+        "dimension": "镜头与姿态",
+        "rule": "偏置全身或四分之三身，人物安静等待或望向街道，避免大幅动作。"
+      },
+      {
+        "dimension": "质感与保真",
+        "rule": "保留暗部层次与少量雨雾；商品不能变成剪影，不强制让面料湿透或增加雨具。"
+      }
+    ],
+    "samples": [
+      {
+        "imageUrl": "/style-library/v2/unique-rain-1.png",
+        "observation": "风衣人物站在玻璃候车亭内，玻璃雨滴与蓝绿、暖黄路面反光形成纵深。"
+      },
+      {
+        "imageUrl": "/style-library/v2/unique-rain-2.png",
+        "observation": "深色大衣人物停在街角雨棚下，后方斑马线、暖色灯光和雨滴可见，主体明暗克制。"
+      },
+      {
+        "imageUrl": "/style-library/v2/unique-rain-3.png",
+        "observation": "酒红外套人物望向橱窗，湿地反光与远处灯光虚化形成安静叙事。"
+      }
+    ],
+    "suitableFor": [
+      "成人外套与大衣",
+      "品牌故事图",
+      "城市氛围穿搭"
+    ],
+    "avoid": [
+      "示例中的人物身份、服装、配色及配件不作为商品事实。",
+      "深色商品在夜景容易丢细节，必须保留主体补光；氛围图不能替代白底商品展示。"
+    ],
+    "provenance": "原创 AI 示例；经 Codex 逐图视觉审阅整理摄影规则，非客户实拍、非模型训练结果"
+  },
+  {
+    "key": "quiet-campaign",
+    "version": "2026-09-08-v1",
+    "name": "静奢实景大片",
+    "category": "ins",
+    "tags": ["静奢", "实景质感", "自然光", "服装大片"],
+    "description": "在旧墙、玻璃与门窗构成的真实空间里，以克制自然光和细微颗粒呈现服装质感，安静而有层次。",
+    "referenceImageUrls": [
+      "/style-library/v3/quiet-campaign-1.png",
+      "/style-library/v3/quiet-campaign-2.png",
+      "/style-library/v3/quiet-campaign-3.png"
+    ],
+    "rules": [
+      {"dimension": "场景", "rule": "选择有使用痕迹的旧墙、门窗或半透明玻璃，利用真实纹理和纵深形成安静背景；保留适度留白，避免装饰喧宾夺主。"},
+      {"dimension": "光线", "rule": "使用自然侧光或阴天漫射光，保留温和明暗层次与织物触感，深色商品须能辨认结构。"},
+      {"dimension": "色彩与质感", "rule": "冷灰、矿物色与低饱和只作用于环境，商品颜色、材质和花纹保持产品事实；少量细颗粒不能抹掉缝线和纽扣。"},
+      {"dimension": "镜头与姿态", "rule": "以商品识别后的展示方式为准。人物出现时采用约 35–50mm 的自然中景或全身视角，站姿或坐姿重心稳定，手臂、窗框和反光避开领口、袖口、腰线及商品关键细节。"}
+    ],
+    "samples": [
+      {"imageUrl": "/style-library/v3/quiet-campaign-1.png", "observation": "人物站在磨损的灰蓝色门与浅色旧墙前，柔和自然光下外套缝线、纽扣和裤装轮廓清楚。"},
+      {"imageUrl": "/style-library/v3/quiet-campaign-2.png", "observation": "人物坐在旧温室石台上，双手支在身体两侧，磨砂玻璃漫射光下针织纹理和开衫门襟可辨。"},
+      {"imageUrl": "/style-library/v3/quiet-campaign-3.png", "observation": "人物停在旧店门内，左侧玻璃反射街景，门框与室内暗部形成层次，外套领口和腰带保持可见。"}
+    ],
+    "suitableFor": ["成人外套与针织", "通勤服装", "服装品牌氛围图"],
+    "avoid": [
+      "示例的人物、服装、配色和场景道具不是商品事实。",
+      "玻璃反射、暗部与颗粒不得遮蔽商品结构；此摄影预设不提供人物身份锁定或逐像素换装保证。"
+    ],
+    "provenance": "原创 AI 示例；参考用户指定作品提炼摄影方法，逐图视觉审阅；非作者原图、非客户实拍"
+  },
+  {
+    "key": "living-street",
+    "version": "2026-09-08-v1",
+    "name": "活人感动态街拍",
+    "category": "街拍",
+    "tags": ["活人感", "动态抓拍", "朋友视角", "生活瞬间"],
+    "description": "把走路、回头、拨头发和起身等生活动作融入街拍，让视线、身体重心、衣物与周围环境自然相连。",
+    "referenceImageUrls": [
+      "/style-library/v3/living-street-1.png",
+      "/style-library/v3/living-street-2.png",
+      "/style-library/v3/living-street-3.png"
+    ],
+    "rules": [
+      {"dimension": "动作与重心", "rule": "以商品识别后的展示方式为准。人物出现时选择走路、转身、拨头发或从座位起身的一段真实动作，明确承重脚与手部正在做什么，保持可信的关节和身体重心。"},
+      {"dimension": "人物与环境", "rule": "让视线朝向同伴或现场对象，头发与衣摆对步伐和微风产生轻微反应；动作自然，避免夸张摆拍和脱离场景的表情。"},
+      {"dimension": "镜头与光线", "rule": "采用约 35–40mm 的近距离朋友视角与轻微非对称构图，保留街道纵深；自然环境光配合克制补光，保留真实阴影与少量数字颗粒。"},
+      {"dimension": "商品可见性", "rule": "手臂、头发和道具避开领口、袖口、腰线以及商品关键细节；动作幅度服从商品展示，衣物结构与纹理清晰，禁止用动态模糊掩盖细节，商品本色不随环境调色改变。"}
+    ],
+    "samples": [
+      {"imageUrl": "/style-library/v3/living-street-1.png", "observation": "人物在人行道上迈步并望向画外，布袋低垂在身体侧面，手臂随步伐摆动，侧后方日光保留树影与道路纵深。"},
+      {"imageUrl": "/style-library/v3/living-street-2.png", "observation": "人物在街角轻拨头发并望向画外，衣摆与头发带有轻微运动，背景人行道和道路保持纵深，衬衫正面可见。"},
+      {"imageUrl": "/style-library/v3/living-street-3.png", "observation": "人物从街边石座起身，一只手支在座面、双脚着地，身体前倾并望向画外，夹克随动作形成自然褶皱。"}
+    ],
+    "suitableFor": ["成人日常服装", "休闲外套与衬衫", "社媒穿搭内容"],
+    "avoid": [
+      "示例中的人物身份、服装、颜色和道具均不作为商品事实。",
+      "先保证商品可辨再增加动作；此预设不提供 Soul ID、人物身份锁定或服装稳定性保证。"
+    ],
+    "provenance": "原创 AI 示例；参考用户指定作品提炼动作与环境关系，逐图视觉审阅；非作者原图、非客户实拍"
+  }
+]

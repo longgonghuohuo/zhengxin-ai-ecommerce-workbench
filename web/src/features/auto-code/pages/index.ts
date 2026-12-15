@@ -1,0 +1,6 @@
+export { CodeGeneratePage } from './CodeGeneratePage'
+export { PackageManagePage } from './PackageManagePage'
+export { AutoCodeAdminPage } from './AutoCodeAdminPage'
+export { MCPPage } from './MCPPage'
+export { MCPGeneratePage } from './MCPGeneratePage'
+export { MCPTestPage } from './MCPTestPage'

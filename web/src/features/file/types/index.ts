@@ -1,0 +1,22 @@
+// 文件管理类型
+export type {
+  NuwaFile,
+  FileCategory,
+  FileUploadResponse,
+  FileListRequest,
+  FileListResponse,
+  DeleteFileRequest,
+  EditFileNameRequest,
+  ImportUrlItem,
+  ImportUrlRequest,
+  CategoryRequest,
+  DeleteCategoryRequest,
+  FileSearchParams,
+  FilePaginationParams,
+  FileManagementState,
+  FileUploadProps,
+  FilePreviewProps,
+  FileActionProps,
+  CategoryTreeProps,
+  CategoryFormProps,
+} from './file'

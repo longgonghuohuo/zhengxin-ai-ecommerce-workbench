@@ -1,0 +1,70 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* 添加对装饰器的支持 */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+
+    /* 模块解析配置 */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Path Aliases */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@/node-registries": ["src/plugins/workflow/node-registries"],
+      "@/node-registries/*": ["src/plugins/workflow/node-registries/*"],
+      /* Workflow stubs - 插件内部依赖 */
+      "@coze-arch/bot-icons": ["src/plugins/workflow/stubs/bot-icons"],
+      "@coze-arch/i18n": ["src/plugins/workflow/stubs/i18n.tsx"],
+      "@coze-arch/i18n/i18n-provider": ["src/plugins/workflow/stubs/i18n.tsx"],
+      "@coze-arch/bot-semi": ["src/plugins/workflow/stubs/bot-semi"],
+      "@coze-arch/bot-semi/*": ["node_modules/@douyinfe/semi-ui/lib/es/*"],
+      "@coze-arch/bot-flags": ["src/plugins/workflow/stubs/bot-flags"],
+      "@coze-arch/hooks": ["src/plugins/workflow/stubs/hooks"],
+      "@coze-workflow/base": ["src/plugins/workflow/stubs/workflow-base"],
+      "@coze-workflow/base/*": ["src/plugins/workflow/stubs/workflow-nodes"],
+      "@coze-workflow/nodes": ["src/plugins/workflow/stubs/workflow-nodes"],
+      /* 项目主体路径 */
+      "@/components/*": ["src/components/*"],
+      "@/lib/*": ["src/lib/*"],
+      "@/features/*": ["src/features/*"],
+      "@/plugins/*": ["src/plugins/*"],
+      "@/hooks/*": ["src/hooks/*"],
+      "@/services/*": ["src/services/*"],
+      "@/store/*": ["src/store/*"],
+      "@/types/*": ["src/types/*"],
+      "@/utils/*": ["src/utils/*"]
+    }
+  },
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    },
+
+  ],
+  "include": ["src"]
+}

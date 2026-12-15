@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "assistant_summary": { "type": "string", "minLength": 1 },
+    "prompt_version": { "type": "integer", "minimum": 1 },
+    "role_analysis": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mission": { "type": "string", "minLength": 1 },
+        "ninety_day_outcome": { "type": "string", "minLength": 1 },
+        "key_success_conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "main_failure_risks": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "criteria_design_logic": { "type": "string", "minLength": 1 }
+      },
+      "required": [
+        "mission",
+        "ninety_day_outcome",
+        "key_success_conditions",
+        "main_failure_risks",
+        "criteria_design_logic"
+      ]
+    },
+    "input_usage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_description": { "type": "string", "enum": ["used"] },
+        "recruitment_clarification": { "type": "string", "enum": ["used"] },
+        "company_context_fields_used": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "interview_stages_used": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "enum": ["hr", "business", "final"] }
+        },
+        "missing_context": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      },
+      "required": [
+        "job_description",
+        "recruitment_clarification",
+        "company_context_fields_used",
+        "interview_stages_used",
+        "missing_context"
+      ]
+    },
+    "needs_confirmation": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "question": { "type": "string", "minLength": 1 },
+          "reason": { "type": "string", "minLength": 1 }
+        },
+        "required": ["question", "reason"]
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "type": {
+            "type": "string",
+            "enum": ["required", "preferred", "trainable", "disqualifier"]
+          },
+          "description": { "type": "string", "minLength": 1 },
+          "supporting_jd_evidence": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "supporting_clarification_evidence": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "source_status": {
+            "type": "string",
+            "enum": ["confirmed", "suggested"]
+          },
+          "weight": { "type": "integer", "minimum": 0, "maximum": 100 },
+          "primary_stage": {
+            "type": "string",
+            "enum": ["hr", "business", "final"]
+          },
+          "verification_question": { "type": "string", "minLength": 1 },
+          "follow_up_questions": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "evidence_to_capture": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "anchor_1": { "type": "string", "minLength": 1 },
+          "anchor_3": { "type": "string", "minLength": 1 },
+          "anchor_5": { "type": "string", "minLength": 1 },
+          "bias_warning": { "type": "string", "minLength": 1 }
+        },
+        "required": [
+          "label",
+          "type",
+          "description",
+          "supporting_jd_evidence",
+          "supporting_clarification_evidence",
+          "source_status",
+          "weight",
+          "primary_stage",
+          "verification_question",
+          "follow_up_questions",
+          "evidence_to_capture",
+          "anchor_1",
+          "anchor_3",
+          "anchor_5",
+          "bias_warning"
+        ]
+      }
+    },
+    "coverage_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "covered_jd_requirements": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "uncovered_jd_requirements": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "weight_total": { "type": "integer", "enum": [100] }
+      },
+      "required": ["covered_jd_requirements", "uncovered_jd_requirements", "weight_total"]
+    }
+  },
+  "required": [
+    "assistant_summary",
+    "prompt_version",
+    "role_analysis",
+    "input_usage",
+    "needs_confirmation",
+    "criteria",
+    "coverage_check"
+  ]
+}

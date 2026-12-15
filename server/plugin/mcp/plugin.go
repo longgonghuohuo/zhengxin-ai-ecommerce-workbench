@@ -1,0 +1,29 @@
+package mcp
+
+import (
+	"context"
+
+	"github.com/gin-gonic/gin"
+	"github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench/server/plugin/mcp/initialize"
+	interfaces "github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench/server/utils/plugin/v2"
+)
+
+var _ interfaces.Plugin = (*plugin)(nil)
+
+var Plugin = new(plugin)
+
+type plugin struct{}
+
+// 如果需要配置文件，请到config.Config中填充配置结构，且到下方发放中填入其在config.yaml中的key并添加如下方法
+// initialize.Viper()
+// 安装插件时候自动注册的api数据请到下方法.Api方法中实现并添加如下方法
+// initialize.Api(ctx)
+// 安装插件时候自动注册的api数据请到下方法.Menu方法中实现并添加如下方法
+// initialize.Menu(ctx)
+func (p *plugin) Register(group *gin.Engine) {
+	ctx := context.Background()
+	initialize.Gorm()
+	initialize.Api(ctx)
+	initialize.Menu(ctx)
+	initialize.Router(group)
+}

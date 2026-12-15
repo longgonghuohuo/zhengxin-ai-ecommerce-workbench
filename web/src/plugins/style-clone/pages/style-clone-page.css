@@ -1,0 +1,49 @@
+/* Local campaign palette; shared controls inherit semantic tokens. */
+.style-clone-page {
+  --primary: #ee5100;
+  --primary-foreground: #fff;
+  --ring: #ee5100;
+  --style-clone-warm: #fff9ec;
+  --style-clone-peach: #fff0dd;
+}
+.dark .style-clone-page {
+  --primary: #ff914d;
+  --primary-foreground: #23170e;
+  --ring: #ff914d;
+  --style-clone-warm: #24211c;
+  --style-clone-peach: #30251c;
+}
+.style-clone-hero {
+  background: linear-gradient(130deg, var(--style-clone-warm), var(--style-clone-peach));
+}
+.style-clone-title {
+  font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', var(--font-serif);
+  overflow-wrap: anywhere;
+}
+.style-clone-card :is(input, textarea, [role='combobox']) {
+  border-radius: 0.875rem;
+}
+.style-clone-upload.is-empty > .grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.style-clone-upload.is-empty [role='button'] {
+  aspect-ratio: auto;
+  min-height: 11rem;
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--muted) 35%, transparent);
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.style-clone-upload.is-empty [role='button']::after {
+  content: '点击或拖入图片';
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+.style-clone-upload button:focus-visible {
+  opacity: 1;
+}
+@media (hover: none) {
+  .style-clone-upload button {
+    opacity: 1;
+  }
+}

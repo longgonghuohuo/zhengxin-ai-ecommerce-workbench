@@ -1,0 +1,5756 @@
+[
+{
+"text": "1080",
+"langZh": "",
+"subType": "quality",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Cycles Render",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "CyclesRender",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "blender 3d",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Glassmorphism",
+"langZh": "玻璃形态",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Glass Morphism",
+"langZh": "玻璃形态",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "abstract",
+"langZh": "抽象",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "UHD",
+"langZh": "超高清",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "1080P",
+"langZh": "",
+"subType": "quality",
+"dir": "质量/画质",
+"desc": ""
+},
+{
+"text": "retina",
+"langZh": "视网膜屏",
+"subType": "quality",
+"dir": "质量/画质",
+"desc": ""
+},
+{
+"text": "HD",
+"langZh": "",
+"subType": "quality",
+"dir": "质量/画质",
+"desc": ""
+},
+{
+"text": "modern minimalist illustration",
+"langZh": "现代极简主义插画",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Conceptual art",
+"langZh": "概念艺术",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Social realism",
+"langZh": "社会现实主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "interior architecture",
+"langZh": "室内建筑",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "modern",
+"langZh": "现代",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "anime",
+"langZh": "动漫",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Minimalism",
+"langZh": "极简主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Romanticism",
+"langZh": "浪漫主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Gothic art",
+"langZh": "哥特式艺术",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "American propaganda poster",
+"langZh": "美国宣传海报",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "c4d",
+"langZh": "c4d",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Expressionism",
+"langZh": "表现主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Realism",
+"langZh": "现实主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Contemporary art",
+"langZh": "当代艺术",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Dutch Golden Age painting",
+"langZh": "荷兰黄金时期绘画",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Pop art",
+"langZh": "波普艺术",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Monet",
+"langZh": "莫奈",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Northern Renaissance",
+"langZh": "北方文艺复兴",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Dadaism",
+"langZh": "达达主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Luminism",
+"langZh": "明亮主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "hyperdetailed",
+"langZh": "超写实",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Art Deco",
+"langZh": "装饰艺术",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "rococo style",
+"langZh": "洛可可风格",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "chiaroscuro",
+"langZh": "明暗对比",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "Tonalism",
+"langZh": "色调主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "3d rendering",
+"langZh": "3D渲染",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Fauvism",
+"langZh": "野兽派",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "punk woman",
+"langZh": "朋克女性",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Carl Larsson",
+"langZh": "卡尔·拉尔松风格的画作",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Mannerism",
+"langZh": "后期文艺复兴",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Action painting",
+"langZh": "行动绘画",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "blender",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "anatomically correct",
+"langZh": "解剖学正确",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "Cubist Futurism",
+"langZh": "立体派未来主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Futurism",
+"langZh": "未来主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Neoclassicism",
+"langZh": "新古典主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Baroque",
+"langZh": "巴洛克",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Genre painting",
+"langZh": "风俗画",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Constructivism",
+"langZh": "构成主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "by Alfons Mucha",
+"langZh": "由阿尔方斯·穆卡制作",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "blind box toy style",
+"langZh": "盲盒玩具风格",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Ukiyo-e",
+"langZh": "浮世绘",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Rococo",
+"langZh": "洛可可",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "high detail",
+"langZh": "高细节",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Op art",
+"langZh": "视错觉艺术",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Color Field painting",
+"langZh": "色块画",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Renaissance",
+"langZh": "文艺复兴",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Surrealism",
+"langZh": "超现实主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Bauhaus",
+"langZh": "包豪斯",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Abstract expressionism",
+"langZh": "抽象表现主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Pre-Raphaelite Brotherhood",
+"langZh": "前拉斐尔派兄弟会",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Impressionism",
+"langZh": "印象派",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "feminist woman",
+"langZh": "女权主义",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "ccurate",
+"langZh": "准确",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "Classicism",
+"langZh": "古典主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Hyperrealism",
+"langZh": "超现实主义细节画派",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Ghibli-like colours",
+"langZh": "吉卜力色彩",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Art Nouveau",
+"langZh": "新艺术运动",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Suprematism",
+"langZh": "至高主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Abstractionism",
+"langZh": "抽象主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "pre-rephaëlite painting",
+"langZh": "前拉斐尔派绘画",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "textured skin",
+"langZh": "质感皮肤",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "anime style",
+"langZh": "动漫风格",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Post-Impressionism",
+"langZh": "后印象派",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "En plein air",
+"langZh": "野外写生",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "super detail",
+"langZh": "非常详细",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "high details",
+"langZh": "高细节",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "8k octane",
+"langZh": "8k八角渲染",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "timeless modern",
+"langZh": "永恒的现代",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Pointillism",
+"langZh": "点彩派",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Verism",
+"langZh": "写实主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "raised fist",
+"langZh": "扬起的拳头",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Ashcan School",
+"langZh": "垃圾桶派",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "soft colors",
+"langZh": "柔和的颜色",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Naïve art",
+"langZh": "原始艺术",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "careful line drawing",
+"langZh": "细心的线条绘画",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Pixar",
+"langZh": "皮克斯",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "Cubism",
+"langZh": "立体主义",
+"subType": "style",
+"dir": "绘画/风格",
+"desc": ""
+},
+{
+"text": "soft lighting",
+"langZh": "柔和的灯光",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "test1",
+"langZh": "",
+"subType": "normal",
+"dir": "",
+"desc": ""
+},
+{
+"text": "depth of field",
+"langZh": "背景虚化",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "Ultra - wide angle",
+"langZh": "超广角",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Portrait photography",
+"langZh": "人像摄影",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Color correction",
+"langZh": "色彩校正",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Cinematic",
+"langZh": "电影",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "photorealistic",
+"langZh": "真实感",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "cinematography",
+"langZh": "电影摄影",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "retrofuturism",
+"langZh": "复古未来主义",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "16k",
+"langZh": "",
+"subType": "quality",
+"dir": "质量/画质",
+"desc": ""
+},
+{
+"text": "IP",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "8k",
+"langZh": "",
+"subType": "quality",
+"dir": "质量/画质",
+"desc": ""
+},
+{
+"text": "pixel assets",
+"langZh": "像素资产",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "character sheet full-length",
+"langZh": "全身角色表",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Pixel Art",
+"langZh": "像素艺术",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "illustration",
+"langZh": "插画",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Japanese illustration style",
+"langZh": "日本插画风格",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "Character Design",
+"langZh": "角色设计",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "clay render",
+"langZh": "粘土渲染",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "OC renderer",
+"langZh": "OC渲染器",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "award winning",
+"langZh": "屡获殊荣",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "artistic",
+"langZh": "艺术的",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "detail",
+"langZh": "细节",
+"subType": "normal",
+"dir": "",
+"desc": ""
+},
+{
+"text": "cinematic lighting",
+"langZh": "电影光效",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "3D Isometric",
+"langZh": "3D 等距",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "best quality",
+"langZh": "最佳质量",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "detail 8k",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "dribbble",
+"langZh": "Dribbble",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "behance",
+"langZh": "Behance",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "icon style",
+"langZh": "图标样式",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "minimalist",
+"langZh": "极简主义",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "2D",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "3D",
+"langZh": "",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "4K",
+"langZh": "",
+"subType": "quality",
+"dir": "质量/画质",
+"desc": ""
+},
+{
+"text": "unreal engine",
+"langZh": "虚幻引擎",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "hyper realistic",
+"langZh": "超现实主义",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "isometric view",
+"langZh": "等距视图",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "damaged",
+"langZh": "损坏的",
+"subType": "normal",
+"dir": "",
+"desc": ""
+},
+{
+"text": "ruined",
+"langZh": "破败的",
+"subType": "normal",
+"dir": "",
+"desc": ""
+},
+{
+"text": "digital art",
+"langZh": "数字艺术",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "high quality",
+"langZh": "高质量",
+"subType": "quality",
+"dir": "质量",
+"desc": ""
+},
+{
+"text": "trumbledown",
+"langZh": "摇摇欲坠",
+"subType": "normal",
+"dir": "",
+"desc": ""
+},
+{
+"text": "apocalypse",
+"langZh": "启示录",
+"subType": "normal",
+"dir": "",
+"desc": ""
+},
+{
+"text": "isometric projection",
+"langZh": "等距投影",
+"subType": "style",
+"dir": "",
+"desc": ""
+},
+{
+"text": "streaked hair",
+"langZh": "条染",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "multicolored hair",
+"langZh": "多彩头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "colored inner hair",
+"langZh": "内侧染色",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "blonde hair",
+"langZh": "金发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "silver hair",
+"langZh": "银发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "grey hair",
+"langZh": "灰发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "white hair",
+"langZh": "白发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "brown hair",
+"langZh": "茶发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "light brown hair",
+"langZh": "浅褐发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "black hair",
+"langZh": "黑发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "purple hair",
+"langZh": "紫发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "red hair",
+"langZh": "红发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "blue hair",
+"langZh": "蓝发/水色发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "dark blue hair",
+"langZh": "深蓝发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "light blue hair",
+"langZh": "浅蓝发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "green hair",
+"langZh": "绿发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "pink hair",
+"langZh": "粉发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "gradient hair",
+"langZh": "渐变发色",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "rainbow hair",
+"langZh": "彩虹发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "ahoge",
+"langZh": "呆毛",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "asymmetrical hair",
+"langZh": "非对称发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bangs",
+"langZh": "刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "blunt bangs",
+"langZh": "齐刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "braid",
+"langZh": "辫子",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "braided ponytail",
+"langZh": "编织马尾辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "curly hair",
+"langZh": "卷发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "curtained hair",
+"langZh": "窗帘/瀑布发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "double bun",
+"langZh": "双团子头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "drill hair",
+"langZh": "钻头卷/公主卷",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "twin drills",
+"langZh": "双钻头卷",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "quad drills",
+"langZh": "多钻头卷",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "side drill",
+"langZh": "单侧钻头卷",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "french braid",
+"langZh": "法式辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair behind ear",
+"langZh": "耳后发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair between eyes",
+"langZh": "眼间刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "crossed bangs",
+"langZh": "交错刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair bun",
+"langZh": "团子头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair intakes",
+"langZh": "进气口发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair over shoulder",
+"langZh": "披肩发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hime cut",
+"langZh": "姬发式",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "long hair",
+"langZh": "长发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "messy hair",
+"langZh": "凌乱发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "parted bangs",
+"langZh": "分开的刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "ponytail",
+"langZh": "马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "short hair",
+"langZh": "短发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "short ponytail",
+"langZh": "短马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "side swept bangs",
+"langZh": "朝一个方向的刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "side ponytail",
+"langZh": "侧马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "twin braids",
+"langZh": "双辫子",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "twintails",
+"langZh": "双马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "very long hair",
+"langZh": "很长的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "front ponytail",
+"langZh": "前马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "short twintails",
+"langZh": "短双马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "folded ponytail",
+"langZh": "折叠马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "quad tails",
+"langZh": "四马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "single braid",
+"langZh": "单辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "low twin braids",
+"langZh": "低双辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "side braid",
+"langZh": "侧辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "crown braid",
+"langZh": "冠型织辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "dreadlocks",
+"langZh": "脏辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "cone hair bun",
+"langZh": "锥形发髻",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "braided bun",
+"langZh": "辫子髻",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "doughnut hair bun",
+"langZh": "圆环发髻",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "heart hair bun",
+"langZh": "心形发髻",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "wavy hair",
+"langZh": "自然卷",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "asymmetrical bangs",
+"langZh": "不对称刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "swept bangs",
+"langZh": "扫浏海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "sidelocks",
+"langZh": "耳前发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "single sidelock",
+"langZh": "单耳前发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair pulled back",
+"langZh": "头发后梳",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "half updo",
+"langZh": "侧发后梳",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair one side up",
+"langZh": "一侧绑发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair two side up",
+"langZh": "双侧绑发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair spread out",
+"langZh": "散发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "floating hair",
+"langZh": "漂浮的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "straight hair",
+"langZh": "直发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "big hair",
+"langZh": "头发很多的",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "crystal hair",
+"langZh": "水晶状的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "expressive hair",
+"langZh": "富有表现力的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair over eyes",
+"langZh": "头发遮着双眼",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair strand",
+"langZh": "强调一缕一缕感的发型/发丝",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair over one eye",
+"langZh": "头发遮住了一只眼睛",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "shiny hair",
+"langZh": "有光泽的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "wet hair",
+"langZh": "湿头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair slicked back",
+"langZh": "垂下的长鬈发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "high ponytail",
+"langZh": "披在两侧的两条辫子",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "long braid",
+"langZh": "侧马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "low-tied long hair",
+"langZh": "直发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "low ponytail",
+"langZh": "低扎马尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "low twintails",
+"langZh": "低扎双尾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "medium hair",
+"langZh": "中等长发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "ringlets",
+"langZh": "垂下的长鬈发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "side braids",
+"langZh": "披在两侧的两条辫子",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "side bun",
+"langZh": "披在两侧的发髻",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "split ponytail",
+"langZh": "尾部散开的单马尾发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "two side up",
+"langZh": "小型双股辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "absurdly long hair",
+"langZh": "超长的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "cloud hair",
+"langZh": "云絮状发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "flipped hair",
+"langZh": "外卷发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "tentacle hair",
+"langZh": "触手头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "very short hair",
+"langZh": "很短的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bangs pinned back",
+"langZh": "掀起的刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "braided bangs",
+"langZh": "辫子刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "diagonal bangs",
+"langZh": "斜刘海",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "single hair intake",
+"langZh": "单侧进气口发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair ears",
+"langZh": "耳状头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bald",
+"langZh": "秃头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bald girl",
+"langZh": "秃头女孩",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bowl cut",
+"langZh": "锅盖头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "buzz cut",
+"langZh": "寸头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "chonmage",
+"langZh": "丁髷",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "crew cut",
+"langZh": "平头/板寸头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "flattop",
+"langZh": "平顶",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "okappa",
+"langZh": "河童头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "pixie cut",
+"langZh": "精灵头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "undercut",
+"langZh": "帽盔式发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bob cut",
+"langZh": "波波头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "cornrows",
+"langZh": "玉米垄发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "mullet",
+"langZh": "鲻鱼头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "bow-shaped hair",
+"langZh": "弓形头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "front braid",
+"langZh": "前辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "multiple braids",
+"langZh": "多股(麻花)辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "tri braids",
+"langZh": "三股辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "quad braids",
+"langZh": "四股辫",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "triple bun",
+"langZh": "三发髻",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair rings",
+"langZh": "发圈",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "tied hair",
+"langZh": "扎头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "single hair ring",
+"langZh": "单发圈",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "one side up",
+"langZh": "只扎了一边的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "low-braided long hair",
+"langZh": "低辫长发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "mizura",
+"langZh": "角发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "multi-tied hair",
+"langZh": "多扎头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "nihongami",
+"langZh": "日本发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "topknot",
+"langZh": "丸子头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "uneven twintails",
+"langZh": "两股辫子大小不一",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "tri tails",
+"langZh": "有三股辫子",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "quin tails",
+"langZh": "有五股辫子",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "afro",
+"langZh": "鸟窝头/爆炸头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "huge afro",
+"langZh": "超大鸟窝头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "beehive hairdo",
+"langZh": "蜂窝头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "pompadour",
+"langZh": "蓬帕杜发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "quiff",
+"langZh": "蓬松感油头",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair flaps",
+"langZh": "在摆动的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "pointy hair",
+"langZh": "带着尖角的发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "spiked hair",
+"langZh": "刺刺的头发",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "widow's peak",
+"langZh": "美人尖",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "heart ahoge",
+"langZh": "心形呆毛",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "huge ahoge",
+"langZh": "大呆毛",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "antenna hair",
+"langZh": "多根呆毛",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "comb over",
+"langZh": "遮盖头发稀少部分",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "mohawk",
+"langZh": "莫霍克发型",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "lone nape hair",
+"langZh": "孤颈毛",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair bikini",
+"langZh": "头发比基尼",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "hair scarf",
+"langZh": "头发围巾",
+"subType": "normal",
+"dir": "容貌/头发",
+"desc": ""
+},
+{
+"text": "halo",
+"langZh": "头顶光环",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "tokin hat",
+"langZh": "东金帽子",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mini top hat",
+"langZh": "迷你礼帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "beret",
+"langZh": "贝雷帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hood",
+"langZh": "兜帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "nurse cap",
+"langZh": "护士帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "tiara",
+"langZh": "三重冕",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "crown",
+"langZh": "皇冠",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hairpin",
+"langZh": "发卡",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hairband",
+"langZh": "头箍",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hairclip",
+"langZh": "发夹",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair ribbon",
+"langZh": "发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair flower",
+"langZh": "发花",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair ornament",
+"langZh": "头饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair bow",
+"langZh": "蝴蝶结发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "maid headdress",
+"langZh": "女仆头饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "ribbon",
+"langZh": "丝带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "sunglasses",
+"langZh": "太阳镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "blindfold",
+"langZh": "眼罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "eyepatch",
+"langZh": "单眼罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mask",
+"langZh": "面具/眼罩/口罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "jewelry",
+"langZh": "首饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bell",
+"langZh": "铃铛",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "facepaint",
+"langZh": "面纹",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "horns",
+"langZh": "兽角",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "antlers",
+"langZh": "鹿角",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "clover hair ornament",
+"langZh": "三叶草发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "crescent hair ornament",
+"langZh": "月牙发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "demon horns",
+"langZh": "恶魔的角",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "jeweled branch of hourai",
+"langZh": "蓬莱玉枝",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "fish hair ornament",
+"langZh": "鱼形发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "forehead jewel",
+"langZh": "额前有宝石",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "forehead mark",
+"langZh": "额前有图案",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "forehead protector",
+"langZh": "护额",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "kanzashi",
+"langZh": "簪子",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair bobbles",
+"langZh": "头绳",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hairpods",
+"langZh": "头发上成对的像无线蓝牙的发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair bell",
+"langZh": "头发上系着铃铛",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "heart-shaped eyewear",
+"langZh": "心形眼镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "goggles",
+"langZh": "护目镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "rimless eyewear",
+"langZh": "无框眼镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "over-rim eyewear",
+"langZh": "下半无框眼镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "kamina shades",
+"langZh": "卡米纳墨镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "goggles on head",
+"langZh": "头上别着护目镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "goggles on headwear",
+"langZh": "帽子上别着护目镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "head mounted display",
+"langZh": "戴着头戴显示设备",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bandage on",
+"langZh": "贴有绷带的脸",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bandage over one eye",
+"langZh": "缠着绷带的单眼",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "scar across eye",
+"langZh": "眼睛上的疤痕",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "scar on cheek",
+"langZh": "脸颊上的疤痕",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "covered eyes",
+"langZh": "蒙住的眼",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "surgical mask",
+"langZh": "医用口罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mouth mask",
+"langZh": "口罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mouth veil",
+"langZh": "面纱",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "coke-bottle glasses",
+"langZh": "厚如玻璃瓶底的圆眼镜",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "tengu mask",
+"langZh": "天狗面具",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "fox mask",
+"langZh": "狐狸面具",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mask on head",
+"langZh": "掀到头上的面具",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mask pull",
+"langZh": "拉着口罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mask removed",
+"langZh": "摘下的面具",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "gas mask",
+"langZh": "防毒面具",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "anchor choker",
+"langZh": "锚形项圈",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bead necklace",
+"langZh": "珠子项链",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "headphones",
+"langZh": "耳机",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "behind-the-head headphones",
+"langZh": "从后脑戴上的耳机",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "whistle around neck",
+"langZh": "脖子上挂着口哨",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "animal hood",
+"langZh": "兽耳头罩",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bespectacled",
+"langZh": "戴眼镜的",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "fedora",
+"langZh": "软呢帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "witch hat",
+"langZh": "女巫帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "wizard hat",
+"langZh": "法师帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "winged helmet",
+"langZh": "带翅膀的头盔",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hood down",
+"langZh": "放下的兜帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hood up",
+"langZh": "戴起来的兜帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "sailor hat",
+"langZh": "水手帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "santa hat",
+"langZh": "圣诞帽",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "peaked cap",
+"langZh": "类似警帽的帽子",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "elbow pads",
+"langZh": "护肘",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "dragon horns",
+"langZh": "龙角",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "eyewear on head",
+"langZh": "眼镜别在头上",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "mole under eye",
+"langZh": "眼下痣",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "mole under mouth",
+"langZh": "嘴角有痣/美人痣",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "x hair ornament",
+"langZh": "x发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "black hairband",
+"langZh": "黑色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair scrunchie",
+"langZh": "发箍",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "white hairband",
+"langZh": "白色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair tie",
+"langZh": "发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "frog hair ornament",
+"langZh": "青蛙发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "food-themed hair ornament",
+"langZh": "食物发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "star hair ornament",
+"langZh": "星星发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "heart hair ornament",
+"langZh": "心形发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "red hairband",
+"langZh": "红色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "butterfly hair ornament",
+"langZh": "蝴蝶发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "snake hair ornament",
+"langZh": "蛇发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "lolita hairband",
+"langZh": "洛丽塔发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "feather hair ornament",
+"langZh": "羽毛头饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "blue hairband",
+"langZh": "蓝色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "anchor hair ornament",
+"langZh": "锚发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "leaf hair ornament",
+"langZh": "叶发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bunny hair ornament",
+"langZh": "兔子头饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "skull hair ornament",
+"langZh": "骷髅头饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "yellow hairband",
+"langZh": "黄色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "pink hairband",
+"langZh": "粉色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bow hairband",
+"langZh": "蝴蝶结发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "cat hair ornament",
+"langZh": "猫头饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "musical note hair ornament",
+"langZh": "音符发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "carrot hair ornament",
+"langZh": "胡萝卜发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "purple hairband",
+"langZh": "紫色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "hair beads",
+"langZh": "发珠",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "multiple hair bows",
+"langZh": "多个蝴蝶结",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bat hair ornament",
+"langZh": "蝙蝠发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "bone hair ornament",
+"langZh": "骨发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "orange hairband",
+"langZh": "橙色发带",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "snowflake hair ornament",
+"langZh": "雪花发饰",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "flower on head",
+"langZh": "头上有花",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "head wreath",
+"langZh": "头上戴着花冠",
+"subType": "normal",
+"dir": "容貌/头饰",
+"desc": ""
+},
+{
+"text": "heart-shaped pupils",
+"langZh": "爱心瞳",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "rolling eyes",
+"langZh": "翻白眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "crazy eyes",
+"langZh": "疯狂的眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "raised eyebrows",
+"langZh": "挑眉",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "furrowed brow",
+"langZh": "下眉毛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "dashed eyes",
+"langZh": "黑眼圈中的水平线",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "multicolored eyes",
+"langZh": "多色的黑眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "mismatched pupils",
+"langZh": "左右眼颜色不同",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "mismatched sclera",
+"langZh": "左右眼不同颜色的眼白",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "no pupils",
+"langZh": "没有眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "empty eyes",
+"langZh": "空洞眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "blank eyes",
+"langZh": "白眼球",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "dilated pupils",
+"langZh": "瞳孔扩张",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "hollow eyes",
+"langZh": "漆黑的眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "constricted pupils",
+"langZh": "收缩的瞳孔",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "symbol-shaped pupils",
+"langZh": "符号眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "star-shaped pupils",
+"langZh": "星形眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "x-shaped pupils",
+"langZh": "X 形眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "button eyes",
+"langZh": "纽扣眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "eye reflection",
+"langZh": "眼睛反射",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "closed eyes",
+"langZh": "闭上眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "one eye closed",
+"langZh": "闭上一只眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "half-closed eyes",
+"langZh": "半闭眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "eyes closed",
+"langZh": "闭眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "wince",
+"langZh": "闭一只眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "tsurime",
+"langZh": "吊眼角",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "eyeball",
+"langZh": "盯着看",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "tears",
+"langZh": "眼泪",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "gradient eyes",
+"langZh": "渐变瞳色",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "aqua eyes",
+"langZh": "水汪汪大眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "crying with eyes open",
+"langZh": "睁着眼落泪",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "glowing eyes",
+"langZh": "发光眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "half-closed eye",
+"langZh": "半闭的眼睛(单眼)",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "happy tears",
+"langZh": "开心的眼泪",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "sparkling eyes",
+"langZh": "星星眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "glaring",
+"langZh": "轻蔑/怒视",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "streaming tears",
+"langZh": "流泪",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "eyebrows behind hair",
+"langZh": "挡在头发下的眉毛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "wide eyes",
+"langZh": "睁大眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "gradient_eyes",
+"langZh": "渐变眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "cross-eyed",
+"langZh": "斗鸡眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "slit pupils",
+"langZh": "竖瞳孔/猫眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "bloodshot eyes",
+"langZh": "布满血丝的眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "tareme",
+"langZh": "下垂的眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "devil eyes",
+"langZh": "恶魔眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "devil pupils",
+"langZh": "魔瞳",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "snake pupils",
+"langZh": "蛇瞳",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "heterochromia",
+"langZh": "异色瞳",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "purple eyes",
+"langZh": "紫眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "red eyes",
+"langZh": "红眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "white eyes",
+"langZh": "白眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "yellow eyes",
+"langZh": "金眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "sanpaku",
+"langZh": "三白眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "upturned eyes",
+"langZh": "上翘的眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "wide-eyed",
+"langZh": "睁开眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "ringed eyes",
+"langZh": "眼圈",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "pupils sparkling",
+"langZh": "闪闪发光瞳",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "flower-shaped pupils",
+"langZh": "花形瞳孔",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "color contact lenses",
+"langZh": "美瞳",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "longeyelashes",
+"langZh": "长睫毛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "colored eyelashes",
+"langZh": "彩色睫毛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "solid circle eyes",
+"langZh": "实心圆眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "heart-shaped eyes",
+"langZh": "心形眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "@ @",
+"langZh": "晕眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "orange eyes",
+"langZh": "橙色的眼镜",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "pink eyes",
+"langZh": "粉红色的眼睛",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "amber eyes",
+"langZh": "琥珀色眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "pac-man eyes",
+"langZh": "吃豆人形眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "horizontal pupils",
+"langZh": "一字型瞳孔/蛙眼",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "diamond-shaped pupils",
+"langZh": "钻石形瞳孔",
+"subType": "normal",
+"dir": "容貌/眼睛",
+"desc": ""
+},
+{
+"text": "animal ears",
+"langZh": "动物耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "fox ears",
+"langZh": "狐狸耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "cat ears",
+"langZh": "猫耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "dog ears",
+"langZh": "狗耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "mouse ears",
+"langZh": "老鼠耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "pointy ears",
+"langZh": "尖耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "heart earrings",
+"langZh": "心形耳环",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "hoop earrings",
+"langZh": "环状耳环",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "crystal earrings",
+"langZh": "水晶耳环",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "earrings",
+"langZh": "耳环",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "crescent earrings",
+"langZh": "月牙耳环",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "cat ear headphones",
+"langZh": "猫耳式耳机",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "bat ears",
+"langZh": "蝙蝠耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "raccoon ears",
+"langZh": "浣熊耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "long pointy ears",
+"langZh": "尖尖的长耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "covering ears",
+"langZh": "遮住耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "bear ears",
+"langZh": "熊耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "rabbit ears",
+"langZh": "兔子耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "cow ears",
+"langZh": "牛耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "deer ears",
+"langZh": "鹿耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "ferret ears",
+"langZh": "鼬耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "goat ears",
+"langZh": "山羊耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "horse ears",
+"langZh": "马耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "kemonomimi mode",
+"langZh": "兽耳萝莉模式",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "lion ears",
+"langZh": "狮子耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "monkey ears",
+"langZh": "猴耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "panda ears",
+"langZh": "熊猫耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "pikachu ears",
+"langZh": "皮卡丘耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "pig ears",
+"langZh": "猪耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "sheep ears",
+"langZh": "羊耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "squirrel ears",
+"langZh": "松鼠耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "tiger ears",
+"langZh": "虎耳",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "wolf ears",
+"langZh": "狼耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "fake animal ears",
+"langZh": "仿制的动物耳朵",
+"subType": "normal",
+"dir": "容貌/耳朵",
+"desc": ""
+},
+{
+"text": "makeup",
+"langZh": "浓装",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "food on face",
+"langZh": "食物在脸上",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "smelling",
+"langZh": "闻",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "nosebleed",
+"langZh": "鼻血",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "clenched teeth",
+"langZh": "咬牙",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "open mouth",
+"langZh": "张口",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "pout",
+"langZh": "努嘴",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "sigh",
+"langZh": "叹气",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "smile",
+"langZh": "微笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "light smile",
+"langZh": "浅笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "grin",
+"langZh": "露齿而笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "evil smile",
+"langZh": "坏笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "angry",
+"langZh": "生气的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "annoyed",
+"langZh": "苦恼的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "crazy",
+"langZh": "疯狂的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "shy",
+"langZh": "害羞的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "embarrassed",
+"langZh": "尴尬的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "blush",
+"langZh": "脸红的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "sleepy",
+"langZh": "困乏的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "sad",
+"langZh": "悲伤的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "drunk",
+"langZh": "喝醉的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "frown",
+"langZh": "皱眉/蹙额",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "fangs",
+"langZh": "尖牙",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "tongue",
+"langZh": "舌头",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "no nose",
+"langZh": "没有鼻子",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "saliva",
+"langZh": "唾液",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "facial hair",
+"langZh": "胡子",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "fingersmile",
+"langZh": "用手指做出笑脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "mouth hold",
+"langZh": "嘴咬住",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "parted lips",
+"langZh": "嘴唇微张",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "closed mouth",
+"langZh": "闭嘴",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "tongue out",
+"langZh": "吐舌头",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "licking lips",
+"langZh": "舔嘴唇",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "pain",
+"langZh": "疼痛",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "crying",
+"langZh": "哭",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "fume",
+"langZh": "气得冒烟(漫画)",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "grimace",
+"langZh": "厌恶的怪相",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "screaming",
+"langZh": "尖叫",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "v-shaped eyebrows",
+"langZh": "V形眉(表高傲或愤怒)",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "scared",
+"langZh": "害怕的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "scowl",
+"langZh": "怒视/嫌弃/不满",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "serious",
+"langZh": "严肃的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "tearing up",
+"langZh": "要哭的表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "bored",
+"langZh": "无聊的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "gloom (expression)",
+"langZh": "消沉(表情)",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "jealous",
+"langZh": "嫉妒的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "jitome",
+"langZh": "轻蔑的眼神",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "nervous",
+"langZh": "不安的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "nervous smile",
+"langZh": "不安地微笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "shaded",
+"langZh": "阴沉脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "turn pale",
+"langZh": "脸色苍白",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "expressionless",
+"langZh": "无口",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "expressions",
+"langZh": "表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "unconscious",
+"langZh": "失神",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "bright pupils",
+"langZh": "明亮的瞳孔",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "ear blush",
+"langZh": "耳红",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "holding breath",
+"langZh": "憋气",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "puckered lips",
+"langZh": "撅起的嘴唇",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "seductive smile",
+"langZh": "诱人的微笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "smiley",
+"langZh": "笑脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "smirk",
+"langZh": "傻笑/得意的笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "doyagao",
+"langZh": "得意脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "flustered",
+"langZh": "慌乱的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "full blush",
+"langZh": "整张脸泛红",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "heart in eye",
+"langZh": "眼里冒爱心",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "heavy breathing",
+"langZh": "喘粗气",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "moaning",
+"langZh": "呻吟",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "smug",
+"langZh": "得意脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "spit take",
+"langZh": "惊讶或无语到喷了",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "surprised",
+"langZh": "惊讶",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "tsundere",
+"langZh": "傲娇",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "drooling",
+"langZh": "流口水",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "torogao",
+"langZh": "诱惑的表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "ahegao",
+"langZh": "阿嘿颜",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "naughty face",
+"langZh": "下流的表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "naughty",
+"langZh": "下流的表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "endured face",
+"langZh": "忍耐的表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "glint",
+"langZh": "眼中闪现强烈的情感",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "happy",
+"langZh": "快乐/幸福",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "laughing",
+"langZh": "在笑的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "troll",
+"langZh": "嚣张脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "yandere",
+"langZh": "病娇",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "saliva trail",
+"langZh": "唾液拉丝",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "red lips",
+"langZh": "朱唇",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "skin fang",
+"langZh": "虎牙状",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "upper teeth",
+"langZh": "露出上排牙齿",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "fang",
+"langZh": "虎牙",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "fang out",
+"langZh": "露出虎牙/露出尖牙",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "long tongue",
+"langZh": "长舌头",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "forehead",
+"langZh": "额头",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "light blush",
+"langZh": "淡淡的腮红",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "cheek-to-cheek",
+"langZh": "脸贴脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "cheek bulge",
+"langZh": "鼓着腮帮",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "cheek pinching",
+"langZh": "捏脸颊",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "cheek poking",
+"langZh": "戳脸颊",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "cheek pull",
+"langZh": "扯脸颊",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "chin grab",
+"langZh": "抬下巴",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "covering eyes",
+"langZh": "遮住眼睛",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "covering",
+"langZh": "挡住脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "covering mouth",
+"langZh": "挡住嘴巴",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "face-to-face",
+"langZh": "脸贴脸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "facing another",
+"langZh": "二人面对面(脸贴得很近)",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "forehead-to-forehead",
+"langZh": "额头贴额头",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "teeth",
+"langZh": "牙",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "excited",
+"langZh": "兴奋",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "nose blush",
+"langZh": "害羞",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "expressionless eyes",
+"langZh": "失神",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "anger vein",
+"langZh": "青筋",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "blush stickers",
+"langZh": "表情贴纸",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "full-face blush",
+"langZh": "整张脸泛红",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "confused",
+"langZh": "疑惑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "determined",
+"langZh": "有决心的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "disappointed",
+"langZh": "失望的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "disdain",
+"langZh": "蔑视",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "disgust",
+"langZh": "恶心",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "despair",
+"langZh": "绝望",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "envy",
+"langZh": "嫉妒",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "evil",
+"langZh": "邪恶",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "facepalm",
+"langZh": "以手掩面",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "frustrated",
+"langZh": "沮丧",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "guilt",
+"langZh": "有罪的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "kubrick stare",
+"langZh": "库布里克凝视",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "lonely",
+"langZh": "孤独的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "raised eyebrow",
+"langZh": "扬起的眉毛",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "rape face",
+"langZh": "强硬的表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "depressed",
+"langZh": "压抑的/郁闷的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "panicking",
+"langZh": "恐慌的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "worried",
+"langZh": "担忧的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "tired",
+"langZh": "累",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "sulking",
+"langZh": "闷闷不乐",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "thinking",
+"langZh": "思考",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "pensive",
+"langZh": "沉思的",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "upset",
+"langZh": "气愤",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "crazy smile",
+"langZh": "疯狂地笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "forced smile",
+"langZh": "强迫笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "glasgow smile",
+"langZh": "格拉斯哥微笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "sad smile",
+"langZh": "苦笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "stifled laugh",
+"langZh": "憋笑",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "color drain",
+"langZh": "惊讶到掉色",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "horrified",
+"langZh": "恐惧表情",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "sobbing",
+"langZh": "啜泣",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "oral invitation",
+"langZh": "伸出舌头",
+"subType": "normal",
+"dir": "容貌/表情",
+"desc": ""
+},
+{
+"text": "afterimage",
+"langZh": "残像",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "border",
+"langZh": "边框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "framed",
+"langZh": "画框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "outside border",
+"langZh": "一部分画到了背景框外面",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "fading border",
+"langZh": "褪色边框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "rounded corners",
+"langZh": "背景或画框是圆角",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "viewfinder",
+"langZh": "相机取景框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "chart",
+"langZh": "图表",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "character chart",
+"langZh": "人设图",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "reference sheet",
+"langZh": "设定图",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "diagram",
+"langZh": "图表",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "move chart",
+"langZh": "动作演示图",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "relationship graph",
+"langZh": "关系表",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "seating chart",
+"langZh": "座次表",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "stats",
+"langZh": "属性栏/状态表",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "collage",
+"langZh": "拼贴画",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "column lineup",
+"langZh": "小图拼接",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "bust chart",
+"langZh": "胸围图",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "cropped",
+"langZh": "遭到裁剪",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "fake scrollbar",
+"langZh": "假的滚动条",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "head out of frame",
+"langZh": "头部脱框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "out of frame",
+"langZh": "脱框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "feet out of frame",
+"langZh": "脚部脱框",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "isometric",
+"langZh": "等轴",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "letterboxed",
+"langZh": "宽银幕格式",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "pillarboxed",
+"langZh": "柱状画布背景",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "lineup",
+"langZh": "一排人",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "mosaic art",
+"langZh": "马赛克艺术",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "photomosaic",
+"langZh": "马赛克拼图",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "negative space",
+"langZh": "大量留白",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "omake",
+"langZh": "附图",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "partially underwater shot",
+"langZh": "部分水下拍摄",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "social media composition",
+"langZh": "社交媒体整合",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "symmetry",
+"langZh": "左右对称",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "polar opposites",
+"langZh": "两极对称",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "rotational symmetry",
+"langZh": "对称旋转",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "tachi-e",
+"langZh": "立绘样式",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "trim marks",
+"langZh": "裁剪标记",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "zoom layer",
+"langZh": "人物立绘缩放(剪影)图层",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "projected inset",
+"langZh": "类似海报或杂志的插图效果",
+"subType": "style",
+"dir": "构图/形式",
+"desc": ""
+},
+{
+"text": "chromatic aberration",
+"langZh": "色差",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "lens flare",
+"langZh": "镜头光晕",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "motion blur",
+"langZh": "动态模糊",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "sparkle",
+"langZh": "闪耀效果",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "jpeg artifacts",
+"langZh": "JPEG 压缩失真",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "blurry",
+"langZh": "模糊的",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "glowing light",
+"langZh": "荧光",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "god rays",
+"langZh": "神圣感顶光",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "ray tracing",
+"langZh": "光线追踪",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "reflection light",
+"langZh": "反射光",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "overexposure",
+"langZh": "过曝",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "backlighting",
+"langZh": "逆光",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "blending",
+"langZh": "混合",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "bloom",
+"langZh": "盛开",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "bokeh",
+"langZh": "背景散焦",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "caustics",
+"langZh": "焦散",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "chromatic aberration abuse",
+"langZh": "色差滥用",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "diffraction spikes",
+"langZh": "衍射十字星",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "dithering",
+"langZh": "抖动",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "drop shadow",
+"langZh": "立绘阴影",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "emphasis lines",
+"langZh": "集中线",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "film grain",
+"langZh": "胶片颗粒感/老电影滤镜",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "foreshortening",
+"langZh": "正前缩距透视法",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "halftone",
+"langZh": "半调风格",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "image fill",
+"langZh": "图像填充",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "lens flare abuse",
+"langZh": "镜头光晕滥用",
+"subType": "style",
+"dir": "构图/画面效果",
+"desc": ""
+},
+{
+"text": "motion lines",
+"langZh": "体现运动的线",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "multiple monochrome",
+"langZh": "多重单色",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "optical illusion",
+"langZh": "视错觉",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "anaglyph",
+"langZh": "互补色",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "stereogram",
+"langZh": "立体画",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "scanlines",
+"langZh": "扫描线",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "silhouette",
+"langZh": "剪影",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "speed lines",
+"langZh": "速度线",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "vignetting",
+"langZh": "晕影",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "first-person view",
+"langZh": "第一人称视角",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "pov",
+"langZh": "主观视角",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "three sided view",
+"langZh": "三视图",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "multiple views",
+"langZh": "多视图",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "cut-in",
+"langZh": "插入画面",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "blurry foreground",
+"langZh": "前景模糊",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "close-up",
+"langZh": "特写镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "cowboy shot",
+"langZh": "七分身镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "dutch angle",
+"langZh": "德式倾斜镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "fisheye",
+"langZh": "鱼眼镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "hatching (texture)",
+"langZh": "线影法(纹理)",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "vanishing point",
+"langZh": "远景透视画法",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "wide shot",
+"langZh": "广角镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "from above",
+"langZh": "俯视镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "from behind",
+"langZh": "背影",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "from below",
+"langZh": "仰视镜头",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "from outside",
+"langZh": "室外看向室内(的镜头)",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "from side",
+"langZh": "角色的侧面",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "atmospheric perspective",
+"langZh": "大气距离感",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "panorama",
+"langZh": "全景",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "perspective",
+"langZh": "透视画法",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "rotated",
+"langZh": "经过旋转的",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "sideways",
+"langZh": "横向显示的",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "upside-down",
+"langZh": "倒挂的",
+"subType": "style",
+"dir": "构图/视角",
+"desc": ""
+},
+{
+"text": "satellite image",
+"langZh": "卫星鸟瞰",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "macro photo",
+"langZh": "微距照片",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "360 view",
+"langZh": "360 度视角",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Wide-Angle",
+"langZh": "广角",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Ultra-Wide Angle",
+"langZh": "超广角",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Eye-Level Shot",
+"langZh": "人眼视角拍摄",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "f/1.2",
+"langZh": "光圈 F1.2",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "f/1.8",
+"langZh": "光圈 F1.8",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "f/2.8",
+"langZh": "光圈 F2.8",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "f/4.0",
+"langZh": "光圈 F4.0",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "f/16",
+"langZh": "光圈 F16",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "35mm",
+"langZh": "焦距 35mm",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "85mm",
+"langZh": "焦距 85mm",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "135mm",
+"langZh": "焦距 135mm",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Nikon",
+"langZh": "尼康",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Canon",
+"langZh": "佳能",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Fujifilm",
+"langZh": "富士",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Hasselblad",
+"langZh": "哈数",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Sony FE",
+"langZh": "索尼镜头",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Sony FE GM",
+"langZh": "索尼大师镜头",
+"subType": "style",
+"dir": "构图/镜头",
+"desc": ""
+},
+{
+"text": "Fujicolor",
+"langZh": "富士色彩",
+"subType": "style",
+"dir": "画面效果",
+"desc": ""
+},
+{
+"text": "--version",
+"langZh": "版本",
+"subType": "command",
+"dir": "命令/版本",
+"desc": "模型版本"
+},
+{
+"text": "—version",
+"langZh": "版本",
+"subType": "command",
+"dir": "",
+"desc": "模型版本"
+},
+{
+"text": "--v",
+"langZh": "版本",
+"subType": "command",
+"dir": "",
+"desc": "模型版本"
+},
+{
+"text": "—v",
+"langZh": "版本",
+"subType": "command",
+"dir": "",
+"desc": "模型版本"
+},
+{
+"text": "--aspect",
+"langZh": "宽高比",
+"subType": "command",
+"dir": "命令/宽高比",
+"desc": "生成图片的宽高比尺寸"
+},
+{
+"text": "—aspect",
+"langZh": "宽高比",
+"subType": "command",
+"dir": "",
+"desc": "生成图片的宽高比尺寸"
+},
+{
+"text": "--ar",
+"langZh": "宽高比",
+"subType": "command",
+"dir": "",
+"desc": "生成图片的宽高比尺寸"
+},
+{
+"text": "—ar",
+"langZh": "宽高比",
+"subType": "command",
+"dir": "",
+"desc": "生成图片的宽高比尺寸"
+},
+{
+"text": "--cref",
+"langZh": "一致性引用源",
+"subType": "command",
+"dir": "命令/一致性引用源",
+"desc": "生成与提供的链接一致性的结果（后跟链接）"
+},
+{
+"text": "—cref",
+"langZh": "一致性引用源",
+"subType": "command",
+"dir": "",
+"desc": "生成与提供的链接一致性的结果（后跟链接）"
+},
+{
+"text": "--cw",
+"langZh": "一致性权重",
+"subType": "command",
+"dir": "命令/一致性权重",
+"desc": "<0–100>，数值越大一致性越高"
+},
+{
+"text": "—cw",
+"langZh": "一致性权重",
+"subType": "command",
+"dir": "",
+"desc": "<0–100>，数值越大一致性越高"
+},
+{
+"text": "--tile",
+"langZh": "无缝拼贴图案",
+"subType": "command",
+"dir": "命令/无缝拼贴图案",
+"desc": "生成无缝拼贴图案"
+},
+{
+"text": "—tile",
+"langZh": "无缝拼贴图案",
+"subType": "command",
+"dir": "",
+"desc": "生成无缝拼贴图案"
+},
+{
+"text": "--chaos",
+"langZh": "多样性",
+"subType": "command",
+"dir": "命令/多样性",
+"desc": "<0–100>，多样性数值越高，越能产生更多意想不到的结果和组合，越小越能产生更稳定、更可重复的结果"
+},
+{
+"text": "—chaos",
+"langZh": "多样性",
+"subType": "command",
+"dir": "",
+"desc": "<0–100>，多样性数值越高，越能产生更多意想不到的结果和组合，越小越能产生更稳定、更可重复的结果"
+},
+{
+"text": "--c",
+"langZh": "多样性",
+"subType": "command",
+"dir": "",
+"desc": "<0–100>，多样性数值越高，越能产生更多意想不到的结果和组合，越小越能产生更稳定、更可重复的结果"
+},
+{
+"text": "—c",
+"langZh": "多样性",
+"subType": "command",
+"dir": "",
+"desc": "<0–100>，多样性数值越高，越能产生更多意想不到的结果和组合，越小越能产生更稳定、更可重复的结果"
+},
+{
+"text": "--no",
+"langZh": "负面",
+"subType": "command",
+"dir": "命令/负面",
+"desc": "<0–100> 多样性数值越高，越能产生更多意想不到的结果和组合，越小越能产生更稳定、更可重复的结果。默认值为 0"
+},
+{
+"text": "—no",
+"langZh": "负面",
+"subType": "command",
+"dir": "",
+"desc": "<0–100> 多样性数值越高，越能产生更多意想不到的结果和组合，越小越能产生更稳定、更可重复的结果。默认值为 0"
+},
+{
+"text": "--quality",
+"langZh": "质量",
+"subType": "command",
+"dir": "命令/质量",
+"desc": "<.25, .5, 1, 2> 要花费多少渲染时间（迭代步数），更高通常会产生更多的细节，但高 --quality 并不总能产生更好的结果。默认值为 1 "
+},
+{
+"text": "—quality",
+"langZh": "质量",
+"subType": "command",
+"dir": "",
+"desc": "<.25, .5, 1, 2> 要花费多少渲染时间（迭代步数），更高通常会产生更多的细节，但高 --quality 并不总能产生更好的结果。默认值为 1 "
+},
+{
+"text": "--q",
+"langZh": "质量",
+"subType": "command",
+"dir": "",
+"desc": "<.25, .5, 1, 2> 要花费多少渲染时间（迭代步数），更高通常会产生更多的细节，但高 --quality 并不总能产生更好的结果。默认值为 1 "
+},
+{
+"text": "—q",
+"langZh": "质量",
+"subType": "command",
+"dir": "",
+"desc": "<.25, .5, 1, 2> 要花费多少渲染时间（迭代步数），更高通常会产生更多的细节，但高 --quality 并不总能产生更好的结果。默认值为 1 "
+},
+{
+"text": "--seed",
+"langZh": "种子",
+"subType": "command",
+"dir": "命令/种子",
+"desc": "<0–4294967295> 指定随机种子，相同的提示词与相同的种子能产生相似的结果"
+},
+{
+"text": "—seed",
+"langZh": "种子",
+"subType": "command",
+"dir": "",
+"desc": "<0–4294967295> 指定随机种子，相同的提示词与相同的种子能产生相似的结果"
+},
+{
+"text": "--sameseed",
+"langZh": "相似种子",
+"subType": "command",
+"dir": "命令/相似种子",
+"desc": "<0–4294967295> 比 --seed 能生成更相似的结果"
+},
+{
+"text": "—sameseed",
+"langZh": "相似种子",
+"subType": "command",
+"dir": "",
+"desc": "<0–4294967295> 比 --seed 能生成更相似的结果"
+},
+{
+"text": "--stop",
+"langZh": "停止",
+"subType": "command",
+"dir": "命令/停止",
+"desc": "<10–100> 在流程中途结束生成。以较早的百分比停止流程会产生更模糊、更不细致的结果"
+},
+{
+"text": "—stop",
+"langZh": "停止",
+"subType": "command",
+"dir": "",
+"desc": "<10–100> 在流程中途结束生成。以较早的百分比停止流程会产生更模糊、更不细致的结果"
+},
+{
+"text": "--style",
+"langZh": "风格",
+"subType": "command",
+"dir": "命令/风格",
+"desc": "<raw, 4a, 4b or 4c> 模型版本的风格之间切换"
+},
+{
+"text": "—style",
+"langZh": "风格",
+"subType": "command",
+"dir": "",
+"desc": "<raw, 4a, 4b or 4c> 模型版本的风格之间切换"
+},
+{
+"text": "--stylize",
+"langZh": "风格化",
+"subType": "command",
+"dir": "命令/风格化",
+"desc": "<0–1000> 越高结果的艺术性越高，越低越像真实图片。默认 100"
+},
+{
+"text": "—stylize",
+"langZh": "风格化",
+"subType": "command",
+"dir": "",
+"desc": "<0–1000> 越高结果的艺术性越高，越低越像真实图片。默认 100"
+},
+{
+"text": "--s",
+"langZh": "风格化",
+"subType": "command",
+"dir": "",
+"desc": "<0–1000> 越高结果的艺术性越高，越低越像真实图片。默认 100"
+},
+{
+"text": "—s",
+"langZh": "风格化",
+"subType": "command",
+"dir": "",
+"desc": "<0–1000> 越高结果的艺术性越高，越低越像真实图片。默认 100"
+},
+{
+"text": "--iw",
+"langZh": "图像权重",
+"subType": "command",
+"dir": "命令/图像权重",
+"desc": "相对于文本权重的图像提示权重，默认 0.25"
+},
+{
+"text": "—iw",
+"langZh": "图像权重",
+"subType": "command",
+"dir": "",
+"desc": "相对于文本权重的图像提示权重，默认 0.25"
+},
+{
+"text": "--uplight",
+"langZh": "轻量放大器",
+"subType": "command",
+"dir": "命令/轻量放大器",
+"desc": "选择 U 按钮时使用替代的“轻量”放大器。结果更接近原始网格图像，放大后的图像细节更少，更平滑"
+},
+{
+"text": "—uplight",
+"langZh": "轻量放大器",
+"subType": "command",
+"dir": "",
+"desc": "选择 U 按钮时使用替代的“轻量”放大器。结果更接近原始网格图像，放大后的图像细节更少，更平滑"
+},
+{
+"text": "--upbeta",
+"langZh": "测试版放大器",
+"subType": "command",
+"dir": "命令/测试版放大器",
+"desc": "选择 U 按钮时使用替代的“beta”放大器。结果更接近原始网格图像。放大后的图像添加的细节明显更少"
+},
+{
+"text": "—upbeta",
+"langZh": "测试版放大器",
+"subType": "command",
+"dir": "",
+"desc": "选择 U 按钮时使用替代的“beta”放大器。结果更接近原始网格图像。放大后的图像添加的细节明显更少"
+},
+{
+"text": "--niji",
+"langZh": "动漫模型",
+"subType": "command",
+"dir": "命令/动漫模型",
+"desc": "另一种模型专注于动漫风格的图像"
+},
+{
+"text": "—niji",
+"langZh": "动漫模型",
+"subType": "command",
+"dir": "",
+"desc": "另一种模型专注于动漫风格的图像"
+},
+{
+"text": "--test",
+"langZh": "测试模型",
+"subType": "command",
+"dir": "命令/测试模型",
+"desc": "特殊测试模型"
+},
+{
+"text": "—test",
+"langZh": "测试模型",
+"subType": "command",
+"dir": "",
+"desc": "特殊测试模型"
+},
+{
+"text": "--testp",
+"langZh": "摄影测试模型",
+"subType": "command",
+"dir": "命令/摄影测试模型",
+"desc": "特殊的以摄影为重点的测试模型"
+},
+{
+"text": "—testp",
+"langZh": "摄影测试模型",
+"subType": "command",
+"dir": "",
+"desc": "特殊的以摄影为重点的测试模型"
+},
+{
+"text": "--hd",
+"langZh": "高清模型",
+"subType": "command",
+"dir": "命令/高清模型",
+"desc": "使用早期的替代模型来生成更大、更不一致的图像。该算法可能适用于抽象和风景图像"
+},
+{
+"text": "—hd",
+"langZh": "高清模型",
+"subType": "command",
+"dir": "",
+"desc": "使用早期的替代模型来生成更大、更不一致的图像。该算法可能适用于抽象和风景图像"
+},
+{
+"text": "--repeat",
+"langZh": "重复",
+"subType": "command",
+"dir": "命令/重复",
+"desc": "重复"
+},
+{
+"text": "—repeat",
+"langZh": "重复",
+"subType": "command",
+"dir": "",
+"desc": "重复"
+}
+]
