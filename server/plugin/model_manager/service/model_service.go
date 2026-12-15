@@ -21,7 +21,7 @@ func (s *ModelService) CreateModel(ctx context.Context, m *model.Model) error {
 	if err := global.GVA_DB.WithContext(ctx).First(&provider, m.ProviderId).Error; err != nil {
 		return errors.New("服务商不存在")
 	}
-	if err := model.ValidateRelayModel(provider.Type, m.ModelType); err != nil {
+	if err := validateModelWrite(provider.Type, m.ModelType); err != nil {
 		return err
 	}
 
@@ -54,7 +54,7 @@ func (s *ModelService) UpdateModel(ctx context.Context, m *model.Model) error {
 	}
 	// 停用既有模型不受限制，其余保存都要符合中转站规则。
 	if m.Status == nil || *m.Status {
-		if err := model.ValidateRelayModel(provider.Type, m.ModelType); err != nil {
+		if err := validateModelWrite(provider.Type, m.ModelType); err != nil {
 			return err
 		}
 	}
@@ -106,12 +106,13 @@ func (s *ModelService) SetTypeStatus(ctx context.Context, providerId uint, model
 	if providerId == 0 || modelType == "" {
 		return errors.New("参数缺失")
 	}
-	if status && model.IsRelayOnlyModelType(modelType) {
-		var provider model.ModelProvider
-		if err := global.GVA_DB.WithContext(ctx).First(&provider, providerId).Error; err != nil {
+	if status {
+		var providerType string
+		if err := global.GVA_DB.WithContext(ctx).Model(&model.ModelProvider{}).
+			Where("id = ?", providerId).Pluck("type", &providerType).Error; err != nil {
 			return errors.New("服务商不存在")
 		}
-		if err := model.ValidateRelayModel(provider.Type, modelType); err != nil {
+		if err := validateModelWrite(providerType, modelType); err != nil {
 			return err
 		}
 	}
@@ -297,4 +298,13 @@ func (s *ModelService) GetModelsByProviderId(ctx context.Context, providerId uin
 		Order("created_at DESC").
 		Find(&list).Error
 	return
+}
+
+// validateModelWrite 保存或启用模型时的规则。测试二进制里只保留中转站类型校验，
+// 正式运行时使用完整规则（封闭的模型类型集合 + 专用服务商各自的类型）。
+func validateModelWrite(providerType, modelType string) error {
+	if model.RelayReadsEnforced() {
+		return model.ValidateModelPair(providerType, modelType)
+	}
+	return model.ValidateRelayModel(providerType, modelType)
 }

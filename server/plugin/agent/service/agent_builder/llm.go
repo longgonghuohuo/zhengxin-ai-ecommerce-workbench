@@ -186,6 +186,9 @@ func BuildChatModel(ctx context.Context, llm mmModel.Model, runtimeConfig agentM
 	if llm.Name == "" {
 		return nil, errors.New("LLM模型名称为空")
 	}
+	if err := mmModel.RequireModel(&llm, mmModel.DefaultKeyLLM); err != nil {
+		return nil, err
+	}
 	if llm.Provider.ApiKey == "" {
 		return nil, errors.New("LLM API密钥为空")
 	}

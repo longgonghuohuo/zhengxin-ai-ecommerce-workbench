@@ -22,6 +22,9 @@ func buildImageGenerator(m *mmModel.Model) (external_api.ImageGenerator, error) 
 	if m == nil {
 		return nil, fmt.Errorf("图片模型为空")
 	}
+	if err := mmModel.CheckRelayUse(&m.Provider, "image"); err != nil {
+		return nil, err
+	}
 	if m.Provider.Status == nil || !*m.Provider.Status {
 		return nil, fmt.Errorf("图片模型服务商未启用: %s", m.Provider.Name)
 	}
@@ -52,6 +55,9 @@ func buildImageGenerator(m *mmModel.Model) (external_api.ImageGenerator, error) 
 // buildVideoGenerator 按 provider 协议 + 模型名分发视频 driver。
 // provider 提供网关地址与密钥（model_manager 统一管理）。
 func buildVideoGenerator(m *mmModel.Model) (external_api.VideoGenerator, error) {
+	if err := mmModel.CheckRelayUse(&m.Provider, "video"); err != nil {
+		return nil, err
+	}
 	name := strings.ToLower(strings.TrimSpace(m.Name))
 	providerType := strings.ToLower(strings.TrimSpace(m.Provider.Type))
 	kieCfg := external_api.KieVideoConfig{
@@ -94,7 +100,7 @@ func buildVideoGenerator(m *mmModel.Model) (external_api.VideoGenerator, error) 
 			Host: m.Provider.BaseUrl,
 			Key:  m.Provider.ApiKey,
 		}, m.Name, m.Name, global.GVA_LOG), nil
-	case providerType == "openai" || providerType == "newapi" || providerType == "openai-compatible":
+	case providerType == mmModel.ProviderTypeMuskLoveAI.String() || providerType == "openai" || providerType == "newapi" || providerType == "openai-compatible":
 		// new-api 系聚合网关(maxforai 等)：OpenAI 风格的简化视频接口，
 		// image/video 两个顶层参考素材字段 ⇒ 图 + 参考视频直接生视频。
 		// 本地登记名直接当网关模型名用(在 model_manager 里按网关的叫法登记，如 seedance2.0pro-480)。

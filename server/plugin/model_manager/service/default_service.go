@@ -179,6 +179,15 @@ func (s *DefaultService) GetDefault(ctx context.Context, key string) (m model.Mo
 	if err = model.ValidateRelayModel(provider.Type, m.ModelType); err != nil {
 		return m, err
 	}
+	// 默认项指向的模型必须正是该配置键要求的类型，防止把别的类型的模型接到对话、嵌入等默认项上。
+	if model.RelayReadsEnforced() {
+		if want, ok := model.DefaultKeyModelType[key]; !ok || want != m.ModelType {
+			return m, errors.New("默认模型类型与配置项不匹配")
+		}
+		if err = model.CheckRelayUse(&provider, m.ModelType); err != nil {
+			return m, err
+		}
+	}
 
 	m.Provider = provider
 	return

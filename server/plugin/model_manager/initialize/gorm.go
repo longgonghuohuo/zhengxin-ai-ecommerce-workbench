@@ -172,14 +172,14 @@ func Gorm(ctx context.Context) {
 	if err := bootstrapZhengxinFromEnv(ctx); err != nil {
 		zap.L().Error("从环境变量初始化 MuskLove AI 模型失败", zap.Error(err))
 	}
-	// 可选千问引导：密钥仅从部署环境读取，不进入源码。
-	if err := bootstrapDashScopeFromEnv(ctx); err != nil {
-		zap.L().Error("从环境变量初始化千问模型失败", zap.Error(err))
-	}
 
 	// 初始化剩余默认模型配置。放在显式部署引导之后，让 fresh DB 可以
 	// 优先使用明确配置的模型，保留管理员后续手动选择的默认项。
 	initSystemDefaults(ctx)
+
+	// 最后做一次中转站合规巡检，并在运行期间定期重复。
+	EnforceRelayPolicy(ctx)
+	startRelayPolicyWatch()
 }
 
 // backfillModelPrices 给已存在的预置模型回填真实单价。

@@ -59,16 +59,16 @@ type PageModelType =
   | 'ocr'
 
 // 各模态允许展示的服务商类型(null=全部)。图片/视频/音乐/嵌入只列能做该能力的平台。
-// 对话、嵌入、图片和图片识别统一经 MuskLove AI 接入，后端同样会拒绝其他服务商。
+// 对话、嵌入、图片、图片识别和视频统一经 MuskLove AI 接入，后端同样会拒绝其他服务商。
 const RELAY_ONLY_TYPES = ['muskloveai']
-const RELAY_ONLY_MODALITIES: PageModelType[] = ['llm', 'embedding', 'image', 'ocr']
+const RELAY_ONLY_MODALITIES: PageModelType[] = ['llm', 'embedding', 'image', 'ocr', 'video']
 
 const MODALITY_PROVIDER_TYPES: Record<PageModelType, string[] | null> = {
   llm: RELAY_ONLY_TYPES,
-  rerank: ['zhipu', 'siliconflow', 'volcengine_rerank'],
+  rerank: ['volcengine_rerank'],
   embedding: RELAY_ONLY_TYPES,
   image: RELAY_ONLY_TYPES,
-  video: ['volcengine', 'kie', 'grok', 'metaso_h3'],
+  video: RELAY_ONLY_TYPES,
   music: ['kie', 'suno'],
   asr: ['volcengine_asr'],
   // 语音生成（TTS，当前供应商 MiniMax）

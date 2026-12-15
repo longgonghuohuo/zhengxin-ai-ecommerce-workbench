@@ -14,6 +14,7 @@ import (
 	"github.com/cloudwego/eino-ext/components/embedding/openai"
 	"github.com/cloudwego/eino/components/embedding"
 	"github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench/server/plugin/knowledge/plugin"
+	mmModel "github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench/server/plugin/model_manager/model"
 	mmsvc "github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench/server/plugin/model_manager/service"
 	"github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench/server/plugin/model_manager/service/external_api"
 	openaisdk "github.com/sashabaranov/go-openai"
@@ -306,6 +307,13 @@ func NewEmbedderManager(ctx context.Context) (*EmbedderManager, error) {
 		config.Model = m.Name
 		config.Dimensions = 0 // 用模型原生维度(bge-m3=1024 等固定维度模型不接受 dimensions 入参)
 		providerType = m.Provider.Type
+	}
+
+	// 没有可用的默认嵌入模型时会用到 config.yaml 里的地址，它同样只能指向中转站。
+	if providerType == "" && mmModel.RelayReadsEnforced() {
+		if err := mmModel.ValidateRelayBaseURL(config.BaseURL); err != nil {
+			return nil, fmt.Errorf("%w: 嵌入模型需要在「模型管理」的 MuskLove AI 下配置", ErrEmbedderParams)
+		}
 	}
 
 	if config.APIKey == "" {

@@ -129,6 +129,9 @@ func validateChatModel(chatModel mmModel.Model) error {
 	if strings.TrimSpace(chatModel.Name) == "" || strings.ToLower(strings.TrimSpace(chatModel.ModelType)) != "llm" {
 		return fmt.Errorf("对话模型配置无效")
 	}
+	if err := mmModel.RequireModel(&chatModel, mmModel.DefaultKeyLLM); err != nil {
+		return err
+	}
 	if strings.TrimSpace(chatModel.Provider.BaseUrl) == "" {
 		return fmt.Errorf("对话模型 BaseURL 未配置")
 	}

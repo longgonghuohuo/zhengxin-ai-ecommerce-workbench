@@ -40,6 +40,9 @@ func (s *promptGenerator) GeneratePrompt(ctx context.Context, req *request.Gener
 	if err := global.GVA_DB.Preload("Provider").Where("id = ?", req.ModelId).First(&model).Error; err != nil {
 		return nil, fmt.Errorf("模型不存在: %v", err)
 	}
+	if err := mmModel.RequireModel(&model, mmModel.DefaultKeyLLM); err != nil {
+		return nil, err
+	}
 
 	// 构建理想输出部分
 	idealOutputPart := ""

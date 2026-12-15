@@ -138,6 +138,9 @@ func resolveModelRuntime(ctx context.Context) (modelRuntime, error) {
 			continue
 		}
 		candidate.Provider = provider
+		if err := modelManagerModel.RequireModel(&candidate, modelManagerModel.DefaultKeyLLM); err != nil {
+			continue
+		}
 		endpoint, err := endpointFromModel(candidate)
 		if err != nil {
 			return modelRuntime{}, fmt.Errorf("分析模型 %s 配置无效: %w", name, err)

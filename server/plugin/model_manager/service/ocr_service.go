@@ -163,6 +163,9 @@ func resolveOcrModel(ctx context.Context, modelID uint) (model.Model, error) {
 		if m.Status == nil || !*m.Status {
 			return m, fmt.Errorf("模型「%s」未启用", m.Name)
 		}
+		if err := model.RequireModel(&m, model.DefaultKeyOCR); err != nil {
+			return m, err
+		}
 		return m, nil
 	}
 	mdl, err := (&DefaultService{}).GetDefault(ctx, model.DefaultKeyOCR)

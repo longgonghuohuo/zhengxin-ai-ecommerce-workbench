@@ -27,6 +27,9 @@ func (s *ProviderService) CreateProvider(ctx context.Context, provider *model.Mo
 	if provider.Type != "custom" {
 		return errors.New("只能创建自定义类型的服务商")
 	}
+	if model.RelayReadsEnforced() {
+		return errors.New("此版本不支持添加自定义服务商，对话、图片和视频模型请在 MuskLove AI 下配置")
+	}
 
 	// 检查名称是否重复
 	var count int64
@@ -60,6 +63,12 @@ func (s *ProviderService) UpdateProvider(ctx context.Context, provider *model.Mo
 	var current model.ModelProvider
 	if err := global.GVA_DB.WithContext(ctx).First(&current, provider.ID).Error; err != nil {
 		return errors.New("服务商不存在")
+	}
+	if model.RelayReadsEnforced() && !model.IsAllowedProviderType(current.Type) {
+		return errors.New("该服务商在此版本中不可用，对话、图片和视频模型请在 MuskLove AI 下配置")
+	}
+	if model.RelayReadsEnforced() && current.Type != provider.Type {
+		return errors.New("不能更改服务商的类型")
 	}
 	relayType := model.ProviderTypeMuskLoveAI.String()
 	if (current.Type == relayType) != (provider.Type == relayType) {
