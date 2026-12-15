@@ -106,6 +106,9 @@ pnpm dev --host 127.0.0.1
 
 同时请在你的 README 或关于页面注明来源：「基于正心 AI 电商工作台」，并附本仓库链接 <https://github.com/longgonghuohuo/zhengxin-ai-ecommerce-workbench>。
 
-## 联系方式
+## 关于我们
 
-**huohuo1616**
+正心 AI 专注 AI 电商，为电商团队提供 AI 作图、短视频和运营分析工具。
+
+- 官网：<https://us.zhengxinai.vip>
+- 联系方式：**huohuo1616**
